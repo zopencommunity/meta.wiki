@@ -1,6 +1,6 @@
-Tool | Library Dependencies | Command Dependencies
--- | -- | --
-Git | zlib, openssl, libcurl, zoslib | bash (for git scripts such as git-submodule)
+Tool | Library Dependencies | Command Dependencies | OS Dependencies
+-- | -- | -- | --
+Git | zlib, openssl, libcurl, zoslib | bash (for git scripts such as git-submodule) | 
 bash | zoslib  | 
 perl | zoslib  | 
 make | zoslib  | 
