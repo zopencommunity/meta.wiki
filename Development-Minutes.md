@@ -6,7 +6,7 @@ Attendees:
 
 * Happy new year!
 * Dev Meetings Purpose
-  * Facilitate better communication, discuss on contentious topics, get feedback on development activities, and steer the direction of z/OS Open Tools.
+  * Facilitate better communication, discuss and address contentious topics, get feedback on development activities, and steer the direction of z/OS Open Tools.
 * Intros
 * Upcoming Guild Meetings
   * APAC: Jan. 23 (7am EST)
