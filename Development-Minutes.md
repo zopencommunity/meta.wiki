@@ -35,13 +35,13 @@ Attendees:
     * Works with ebcdic programs (like cat): 819 tagged files get auto-converted for EBCDIC programs with AUTOCVT=ON
     * Does not require setting AUTOCVT=ALL
   * Cons:
+    * Violates principle of least surprise - The file tag and encoded contents are not matching
     * Some chars like ¬ have a different encoding in UTF-8 vs 819.
-    * The file tag and encoded contents are not matching
 * Rocket's Git
   * Currents tags UTF-8 files as UTF8 (1208)
   * Pros:
     * Encoding contents and file tag match. More intuitive
   * Cons:
     * UTF8 tagged files do not get auto-converted to EBCDIC for ebcdic programs (in AUTOCVT=ON)
-    * Requires AUTOCVT=ALL
+    * Requires AUTOCVT=ALL which is not widely used
 
