@@ -1,6 +1,6 @@
 # Jan 11, 2024
 
-Attendees: Igor, 
+Attendees: 
 
 # Agenda
 
@@ -11,9 +11,11 @@ Attendees: Igor,
 * Upcoming Guild Meetings
   * APAC: Jan. 23 (7am EST)
   * Americs/Europe: Feb. 7 (11am EST)
-* Upcoming changes
-* LinkedIn Group
-* Testimonials/Success Stories
+* What we're working on?
+  * Logo
+  * LinkedIn Group?
+  * Testimonials/Success Stories
+  * Collecting z/OS Open Tools usage
 * Technical discussions
   * Git's handling of UTF-8 encoded files
 
