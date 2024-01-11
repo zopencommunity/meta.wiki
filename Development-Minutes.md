@@ -12,8 +12,8 @@ Attendees:
   * APAC: Jan. 23 (7am EST)
   * Americas/Europe: Feb. 7 (11am EST)
 * What we're working on?
-  * Logo
   * Evangelism:
+    * Logo (identity)
     * LinkedIn Group?
     * Testimonials/Success Stories
     * Providing zHW access
