@@ -19,11 +19,9 @@ Attendees:
 * Tools to consider for 2024:
 <img width="633" alt="image" src="https://github.com/ZOSOpenTools/meta/assets/39890068/7a868d75-0c50-4170-a338-d0d32196aba5">
   * git-lfs
-* Technical discussions
-  * Git's handling of UTF-8 encoded files
 
-
-# Git's handling of UTF-8 encoded files
+# Technical discussions
+## Git's handling of UTF-8 encoded files
 * z/OS Open Tools Git:
   * Currently tags UTF-8 files as ASCII ISO8859-1 (819)
   * Pros:
