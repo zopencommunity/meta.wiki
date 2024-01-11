@@ -10,7 +10,7 @@ Attendees:
 * Intros
 * Upcoming Guild Meetings
   * APAC: Jan. 23 (7am EST)
-  * Americs/Europe: Feb. 7 (11am EST)
+  * Americas/Europe: Feb. 7 (11am EST)
 * What we're working on?
   * Logo
   * Evangelism:
