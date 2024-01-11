@@ -16,12 +16,13 @@ Attendees:
     * Logo (identity)
     * LinkedIn Group?
     * Testimonials/Success Stories
-    * Providing zHW access
+    * Make z/OS a first class platform by providing real zHW
     * Social media?
   * Collecting z/OS Open Tools usage
   * Package manager improvements (local installs)
   * V8/gn/depot_tools
   * zoslib
+  * currency
   * Upstreaming (Git)
 * Tools to consider for 2024:
 <img width="633" alt="image" src="https://github.com/ZOSOpenTools/meta/assets/39890068/7a868d75-0c50-4170-a338-d0d32196aba5">
@@ -35,6 +36,7 @@ Attendees:
   * caddy (Joon)
   * neofetch (Anthony)
   * z/OS Tools and Toys (Anthony)
+  * Prometheus (zhilong)
 
 # Technical discussions
 ## Git's handling of UTF-8 encoded files
