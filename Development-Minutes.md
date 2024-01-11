@@ -2,6 +2,8 @@
 
 Attendees: Igor, Mike, Lionel, Erik (mfsysprog), Joon, Vignesh
 
+Recording: [Igor Todorovski's Personal Room-20240111 1600-1](https://ibm.webex.com/ibm/ldr.php?RCID=e9253c4a982c5d8b2581d759669323f1)	mFn62EHp
+
 # Agenda
 
 * Happy new year!
