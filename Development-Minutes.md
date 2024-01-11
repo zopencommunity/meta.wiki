@@ -25,6 +25,7 @@ Attendees:
   * Upstreaming (Git)
 * Tools to consider for 2024:
 <img width="633" alt="image" src="https://github.com/ZOSOpenTools/meta/assets/39890068/7a868d75-0c50-4170-a338-d0d32196aba5">
+
 * Tools/Libraries being worked on:
   * tmux (Igor)
   * Boost (giridhar)
@@ -32,6 +33,8 @@ Attendees:
   * ccache (Sean)
   * gitlab (Joon)
   * caddy (Joon)
+  * neofetch (Anthony)
+  * z/OS Tools and Toys (Anthony)
 
 # Technical discussions
 ## Git's handling of UTF-8 encoded files
