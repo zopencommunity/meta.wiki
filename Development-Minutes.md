@@ -1,6 +1,6 @@
 # Jan 11, 2024
 
-Attendees: 
+Attendees: Igor, Mike, Lionel, Erik (mfsysprog), Joon, Vignesh
 
 # Agenda
 
