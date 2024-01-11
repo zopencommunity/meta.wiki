@@ -16,6 +16,9 @@ Attendees:
   * LinkedIn Group?
   * Testimonials/Success Stories
   * Collecting z/OS Open Tools usage
+* Tools to consider for 2024:
+<img width="633" alt="image" src="https://github.com/ZOSOpenTools/meta/assets/39890068/7a868d75-0c50-4170-a338-d0d32196aba5">
+  * git-lfs
 * Technical discussions
   * Git's handling of UTF-8 encoded files
 
