@@ -5,18 +5,33 @@ Attendees: Igor,
 # Agenda
 
 * Happy new year!
-* Purpose of the dev meetings
+* Dev Meetings Purpose
+  * Facilitate better communication, discuss on contentious topics, get feedback on development activities, and steer the direction of z/OS Open Tools.
 * Intros
 * Upcoming Guild Meetings
+  * APAC: Jan. 23 (7am EST)
+  * Americs/Europe: Feb. 7 (11am EST)
 * Upcoming changes
 * LinkedIn Group
+* Testimonials/Success Stories
 * Technical discussions
+  * Git's handling of UTF-8 encoded files
 
-### Upcoming Guild Meetings
-* Ideas: 
-  * Confirmed: Tree - mfsysprog - try to get him to talk about this (10 mins) - APAC or Americas
-  * CI/CD tools: BuildKite? Gitlab runner?
-  * Core tools (added coreutils, util-linux)
-  * Capturing usage statistics
-  * Enabling Java tools in zopen (java compiler support, ant and groovy) - Mike (10 mins) - Americas
-  * Github actions automation work - bump/triggering of tests on PRs - APAC and Americas
+
+# Git's handling of UTF-8 encoded files
+* z/OS Open Tools Git:
+  * Currently tags UTF-8 files as ASCII ISO8859-1 (819)
+  * Pros:
+    * Works with ebcdic programs (like cat): 819 tagged files get auto-converted for EBCDIC programs with AUTOCVT=ON
+    * Does not require setting AUTOCVT=ALL
+  * Cons:
+    * Some chars like ¬ have a different encoding in UTF-8 vs 819.
+    * The file tag and encoded contents are not matching
+* Rocket's Git
+  * Currents tags UTF-8 files as UTF8 (1208)
+  * Pros:
+    * Encoding contents and file tag match. More intuitive
+  * Cons:
+    * UTF8 tagged files do not get auto-converted to EBCDIC for ebcdic programs (in AUTOCVT=ON)
+    * Requires AUTOCVT=ALL
+
