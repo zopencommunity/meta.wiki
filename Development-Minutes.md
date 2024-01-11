@@ -13,8 +13,11 @@ Attendees:
   * Americs/Europe: Feb. 7 (11am EST)
 * What we're working on?
   * Logo
-  * LinkedIn Group?
-  * Testimonials/Success Stories
+  * Evangelism:
+    * LinkedIn Group?
+    * Testimonials/Success Stories
+    * Providing zHW access
+    * Social media?
   * Collecting z/OS Open Tools usage
   * Package manager improvements (local installs)
   * V8/gn/depot_tools
