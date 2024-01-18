@@ -1,25 +1,25 @@
 # Jan 18, 2024
 
-Attendees: Igor, Mike, Lionel, Erik (mfsysprog), Joon, Vignesh
+Attendees: 
 
 # Agenda
 
-* Happy new year!
 * Upcoming Guild Meetings
-  * APAC: Jan. 23 (7am EST)
+  * APAC: Jan. 23 (7am EST) - Scheduled! 
+    * https://github.com/orgs/ZOSOpenTools/discussions/664
   * Americas/Europe: Feb. 7 (10am EST)
-* What we're working on?
-  * Evangelism:
-    * Logo (identity)
-    * LinkedIn Group?
-    * Testimonials/Success Stories
-    * Make z/OS a first class platform by providing real zHW
-    * Social media?
+* Topics
+  * Logo
+    * https://github.com/orgs/ZOSOpenTools/discussions/60
+  * LinkedIn Group
+  * Blogging
+    * zoslib 
+  * Testimonials/Success Stories
+  * Integrating vulnerability notifications into zopen
+    * https://google.github.io/osv.dev/
+    * deps.dev
   * Collecting z/OS Open Tools usage
-  * Package manager improvements (local installs)
-  * V8/gn/depot_tools
-  * zoslib
-  * currency
+  * Go tools - install location
   * Upstreaming (Git)
 * Tools to consider for 2024:
 <img width="633" alt="image" src="https://github.com/ZOSOpenTools/meta/assets/39890068/7a868d75-0c50-4170-a338-d0d32196aba5">
@@ -29,30 +29,63 @@ Attendees: Igor, Mike, Lionel, Erik (mfsysprog), Joon, Vignesh
   * Boost (giridhar)
   * Terraform (Pradeep)
   * ccache (Sean)
-  * gitlab (Joon)
   * caddy (Joon)
   * neofetch (Anthony)
   * z/OS Tools and Toys (Anthony)
   * Prometheus (zhilong)
+  * fq
+  * [osv-scanner](https://github.com/google/osv-scanner)
 
 # Technical discussions
-## Git's handling of UTF-8 encoded files
-* z/OS Open Tools Git:
-  * Currently tags UTF-8 files as ASCII ISO8859-1 (819)
-  * Pros:
-    * Works with ebcdic programs (like cat): 819 tagged files get auto-converted for EBCDIC programs with AUTOCVT=ON
-    * Does not require setting AUTOCVT=ALL
-  * Cons:
-    * Violates principle of least surprise - The file tag and encoded contents are not matching
-    * Some chars like ¬ have a different encoding in UTF-8 vs 819.
-* Rocket's Git
-  * Currents tags UTF-8 files as UTF8 (1208)
-  * Pros:
-    * Encoding contents and file tag match. More intuitive
-  * Cons:
-    * UTF8 tagged files do not get auto-converted to EBCDIC for ebcdic programs (in AUTOCVT=ON)
-    * Requires AUTOCVT=ALL which is not widely used
+z/OS Open Tools Git currently tags UTF-8 files as ASCII ISO8859-1 (819).
 
+Problems:
+* Violates principle of least surprise - The file tag and encoded contents are not matching
+* 819 is not a complete subset of UTF-8 (e..g ¬ ), 819 characters can be represented as UTF-8.
+
+Proposal: Switching default tag for UTF-8 encoded files to 1208
+
+Benefits:
+* Smoother transition for Rocket Git users
+* Consistency, no special case
+* Users can rely on .gitattributes or GIT_UTF8_CCSID environment variable to override default setting.
+* Z/OS Open Tools programs already work with UTF-8 since _BPXK_AUTOCVT=ON is set (no translation occurs)
+
+Problems:
+* Existing z/OS Git users may be affected by the change in default behaviour.
+
+## _BPXK_AUTOCVT
+
+ON
+Activates the automatic file conversion of tagged files. This option affects conversion for I/O for regular, pipe, and character-special files that are tagged.
+OFF
+Deactivates the automatic file conversion of tagged files. OFF is the default.
+ALL
+Activates the automatic conversion of tagged files that are supported by Unicode Services. This option affects conversion for I/O for regular and pipe files that are tagged. Setting or unsetting ALL has no effect after translation for a file begins. If the conversion is between EBCDIC and ASCII, this option also affects conversion for I/O for character special files.
+
+## _BPXK_PCCSID
+Identifies the program CCSID for the running thread or user. It can be used to override the internal default of 1047 (EBCDIC). Any value between 0 and 65535 can be assigned, but to avoid any subsequent errors, only values that are supported by Unicode Services should be used. Setting or unsetting this variable has no effect after translation for a file begins. When unset, the internal value of the program CCSID reverts to the default of 1047.
+
+Why UTF-8 tagged files are problematic:
+
+## Problems with _BPXK_PCCSID:
+
+#include <stdio.h>
+#include <stdlib.h>
+
+#define BUFFER_SIZE 4096
+
+int main() {
+    FILE *inputFile, *outputFile;
+    char inputFileName[100], outputFileName[100];
+    char buffer[BUFFER_SIZE];
+    size_t bytesRead;
+    fprintf(stderr, "Before call\n");
+    setenv("_BPXK_PCCSID", "1208", 1);
+    fprintf(stderr, "After call\n");
+}
+
+Program will exit after setenv!
 
 
 # Jan 11, 2024
