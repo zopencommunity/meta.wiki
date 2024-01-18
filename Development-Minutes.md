@@ -1,3 +1,7 @@
+# Jan 25, 2024
+Add your topics here:
+* topic - name
+
 # Jan 18, 2024
 
 Attendees: Joon, CW, Anthony, John, Lionel, Haritha, Russell, Igor
