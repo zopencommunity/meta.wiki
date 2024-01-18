@@ -8,7 +8,7 @@ Attendees: Joon, CW, Anthony, John, Lionel, Haritha, Russell, Igor
 
 Recording: [Igor Todorovski's Personal Room-20240118 1601-1](https://ibm.webex.com/ibm/ldr.php?RCID=8422d9fbd75371f2e01b76c837667d55)	GuKkEuE6
 
-# Agenda
+## Agenda
 
 * Upcoming Guild Meetings
   * APAC: Jan. 23 (7am EST) - Scheduled! 
