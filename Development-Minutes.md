@@ -76,6 +76,7 @@ Why UTF-8 tagged files are problematic:
 
 ## Problems with _BPXK_PCCSID:
 
+```c
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -90,6 +91,7 @@ int main() {
     setenv("_BPXK_PCCSID", "1208", 1);
     fprintf(stderr, "After call\n");
 }
+```
 
 Program will exit after setenv!
 
