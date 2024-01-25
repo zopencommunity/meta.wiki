@@ -4,6 +4,58 @@ Add your topics here:
 * System-wide UTF8 - As a bare minimum, which areas need to add support, to allow this optional z/OS-native UTF8 ecosystem to grow
 (added by Vignesh; not attending this one, just wanted to bring this up; delete this note later)
 
+
+z/OS Open Tools Git currently tags UTF-8 files as ASCII ISO8859-1 (819).
+
+Problems:
+* Violates principle of least surprise - The file tag and encoded contents are not matching
+* 819 is not a complete subset of UTF-8 (e..g ¬ ), 819 characters can be represented as UTF-8.
+
+Proposal: Switching default tag for UTF-8 encoded files to 1208
+
+Benefits:
+* Smoother transition for Rocket Git users
+* Consistency, no special case
+* Users can rely on .gitattributes or GIT_UTF8_CCSID environment variable to override default setting.
+* z/OS Open Tools programs already work with UTF-8 since _BPXK_AUTOCVT=ON is set (no translation occurs)
+
+Problems:
+* Existing z/OS Git users may be affected by the change in default behaviour.
+* IF _BPXK_AUTOCVT=ALL is set, UTF8 to 819 (pccsid) will cause issues
+* Potential solution, set PCCSID to 1208
+
+## _BPXK_AUTOCVT
+
+ON
+Activates the automatic file conversion of tagged files. This option affects conversion for I/O for regular, pipe, and character-special files that are tagged.
+OFF
+Deactivates the automatic file conversion of tagged files. OFF is the default.
+ALL
+Activates the automatic conversion of tagged files that are supported by Unicode Services. This option affects conversion for I/O for regular and pipe files that are tagged. Setting or unsetting ALL has no effect after translation for a file begins. If the conversion is between EBCDIC and ASCII, this option also affects conversion for I/O for character special files.
+
+## _BPXK_PCCSID
+Identifies the program CCSID for the running thread or user. It can be used to override the internal default of 1047 (EBCDIC). Any value between 0 and 65535 can be assigned, but to avoid any subsequent errors, only values that are supported by Unicode Services should be used. Setting or unsetting this variable has no effect after translation for a file begins. When unset, the internal value of the program CCSID reverts to the default of 1047.
+
+Why UTF-8 tagged files are problematic:
+
+## Problems with _BPXK_PCCSID:
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+
+#define BUFFER_SIZE 4096
+
+int main() {
+    FILE *inputFile, *outputFile;
+    char inputFileName[100], outputFileName[100];
+    char buffer[BUFFER_SIZE];
+    size_t bytesRead;
+    fprintf(stderr, "Before call\n");
+    setenv("_BPXK_PCCSID", "1208", 1);
+    fprintf(stderr, "After call\n");
+}
+
 # Jan 18, 2024
 
 Attendees: Joon, CW, Anthony, John, Lionel, Haritha, Russell, Igor
