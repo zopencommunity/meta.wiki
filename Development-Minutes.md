@@ -5,13 +5,16 @@ Add your topics here:
 (added by Vignesh; not attending this one, just wanted to bring this up; delete this note later)
 
 
-z/OS Open Tools Git currently tags UTF-8 files as ASCII ISO8859-1 (819).
+### z/OS Open Tools Git currently tags UTF-8 files as ASCII ISO8859-1 (819).
 
-Problems:
+# Problems:
 * Violates principle of least surprise - The file tag and encoded contents are not matching
 * 819 is not a complete subset of UTF-8 (e..g ¬ ), 819 characters can be represented as UTF-8.
+* working-tree-encoding=ISO8859-1 is considered the same as UTF8 (no conversion)
 
-Proposal: Switching default tag for UTF-8 encoded files to 1208
+Proposal: 
+* Switching default tag for UTF-8 encoded files to 1208
+* working-tree-encoding=ISO8859-1 will convert from UTF8 to ISO8859-1
 
 Benefits:
 * Smoother transition for Rocket Git users
