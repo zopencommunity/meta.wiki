@@ -1,7 +1,8 @@
 # Jan 25, 2024
 Add your topics here:
 * Git UTF8 encoding/file tag
-* 
+* System-wide UTF8 - As a bare minimum, which areas need to add support, to allow this optional z/OS-native UTF8 ecosystem to grow
+(added by Vignesh; not attending this one, just wanted to bring this up; delete this note later)
 
 # Jan 18, 2024
 
