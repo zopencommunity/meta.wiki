@@ -40,25 +40,41 @@ Activates the automatic conversion of tagged files that are supported by Unicode
 ## _BPXK_PCCSID
 Identifies the program CCSID for the running thread or user. It can be used to override the internal default of 1047 (EBCDIC). Any value between 0 and 65535 can be assigned, but to avoid any subsequent errors, only values that are supported by Unicode Services should be used. Setting or unsetting this variable has no effect after translation for a file begins. When unset, the internal value of the program CCSID reverts to the default of 1047.
 
-Why UTF-8 tagged files are problematic:
-
-## Problems with _BPXK_PCCSID:
-
-```c
+```
 #include <stdio.h>
 #include <stdlib.h>
+#include <env.h>
 
 #define BUFFER_SIZE 4096
 
 int main() {
-    FILE *inputFile, *outputFile;
-    char inputFileName[100], outputFileName[100];
     char buffer[BUFFER_SIZE];
-    size_t bytesRead;
-    fprintf(stderr, "Before call\n");
+    
     setenv("_BPXK_PCCSID", "1208", 1);
-    fprintf(stderr, "After call\n");
+    FILE *fin = fopen("codepage.txt","r");
+    fgets(buffer, 100, fin);
+    fprintf(stdout,"%s", buffer);
 }
+```
+
+ вход
+bash-5.2$ /bin/cat (PCSSID=1047) a.txt (1208)
+cat: FSUM6180 file "a.txt": EDC5122I Input/output error.
+bash-5.2$ vim a.txt
+bash-5.2$ /bin/cat a.txt
+💁👌🎍😍
+
+TODOs:
+* unicode system services - requires additional set up
+* __ae_autoconvert_state - does it persist on pthread create/spawn
+* research into why outputting into tty does not display anything
+* _BPXK_TECHNIQUE=
+* _BPXK_TECHNIQUE
+* _BPXK_UNICODE_SUB
+* _BPXK_UNICODE_MAL
+* Pipes cannot be tagged as 1208 - double check
+* Why is there not function to set pccsid?
+* Support for other EBCDIC code pages 1140 or 037 (does it work with AUTOCVT=ALL)?
 
 # Jan 18, 2024
 
