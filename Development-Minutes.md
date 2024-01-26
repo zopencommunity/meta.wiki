@@ -1,3 +1,7 @@
+# Next
+Add your topics here:
+* (Vignesh) For analytics & the OSV scanner, what if the users' systems didn't need to talk to a zopen site? Instead, we can add a verb, say `zopen amisecure`, and it'll generate a short block of text with tool & version numbers. Then, they paste it in a page in the zopen site and that calls the OSV API to get results. This'll allow us to cache status info of tool-version combos and do fewer calls overall. Can't remember... do we have more functionality than this planned for / currently done by the analytics?
+
 # Jan 25, 2024
 Add your topics here:
 * Git UTF8 encoding/file tag
