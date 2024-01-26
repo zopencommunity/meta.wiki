@@ -40,7 +40,7 @@ Activates the automatic conversion of tagged files that are supported by Unicode
 ## _BPXK_PCCSID
 Identifies the program CCSID for the running thread or user. It can be used to override the internal default of 1047 (EBCDIC). Any value between 0 and 65535 can be assigned, but to avoid any subsequent errors, only values that are supported by Unicode Services should be used. Setting or unsetting this variable has no effect after translation for a file begins. When unset, the internal value of the program CCSID reverts to the default of 1047.
 
-```
+```c
 #include <stdio.h>
 #include <stdlib.h>
 #include <env.h>
@@ -56,13 +56,14 @@ int main() {
     fprintf(stdout,"%s", buffer);
 }
 ```
-
+```sh
  вход
 bash-5.2$ /bin/cat (PCSSID=1047) a.txt (1208)
 cat: FSUM6180 file "a.txt": EDC5122I Input/output error.
 bash-5.2$ vim a.txt
 bash-5.2$ /bin/cat a.txt
 💁👌🎍😍
+```
 
 TODOs:
 * unicode system services - requires additional set up
