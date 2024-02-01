@@ -6,7 +6,13 @@ Add your topics here:
 Add your topics here:
 * (Vignesh) For analytics & the OSV scanner, what if the users' systems didn't need to talk to a zopen site? Instead, we can add a verb, say `zopen amisecure`, and it'll generate a short block of text with tool & version numbers. Then, they paste it in a page in the zopen site and that calls the OSV API to get results. This'll allow us to cache status info of tool-version combos and do fewer calls overall. Can't remember... do we have more functionality than this planned for / currently done by the analytics?
 
-* https://google.github.io/osv-scanner/usage/#cc-scanning
+  * https://google.github.io/osv-scanner/usage/#cc-scanning
+  * Proposal: `zopen audit` tool (copied from npm)
+    * Identifies all tools that have an open CVE . 
+    * zopen upgrade --vulnerable - updates vulnerable tools
+    * Implementation: 
+      * Use osv-scanner as part of the CI/CD process to scan the source code and build a database of tool/version + vulnerabilities
+      * We can then use zopen audit and/or a website to query for existing vulnearbilities
 
 * UTF8 Git support:
   * Draft PR: https://github.com/ZOSOpenTools/gitport/pull/108
