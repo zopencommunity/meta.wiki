@@ -6,17 +6,23 @@ Add your topics here:
 Add your topics here:
 * (Vignesh) For analytics & the OSV scanner, what if the users' systems didn't need to talk to a zopen site? Instead, we can add a verb, say `zopen amisecure`, and it'll generate a short block of text with tool & version numbers. Then, they paste it in a page in the zopen site and that calls the OSV API to get results. This'll allow us to cache status info of tool-version combos and do fewer calls overall. Can't remember... do we have more functionality than this planned for / currently done by the analytics?
 
+* https://google.github.io/osv-scanner/usage/#cc-scanning
+
 * UTF8 Git support:
   * Draft PR: https://github.com/ZOSOpenTools/gitport/pull/108
   * __ae_autoconvert_state - does it persist on pthread create/spawn
     * It persists on spawn, but not persist on new threads. The environment variable is used to determine the auto convert state.
+    * If we use setenv in zoslib, we can alleviate it.
 
 * Open Mainframe Project
   * Under evaluation (speaking with council reps)
-    * Benefits: Bring in contributors from different organizations, Drive broad industry awareness with the press and analysts, OMP takes all liability, they can fund the creation of a logo, paid zoom license/slack channel
+    * Benefits: Bring in contributors from different organizations (interns), Drive broad industry awareness with the press and analysts, OMP takes all liability, they can fund the creation of a logo, paid zoom license/slack channel
     * Downsides: Requires yearly re-validation, meetings every other week, share ownership with OMP, specific rules in place (code signing, licensing)
 
+* Meeting duration/timing/frequency:
+  * Proposal to change the meeting to 1 hour earlier (for folks in India).
 
+* Guild Meeting - Feb. 7
   
 
 # Jan 25, 2024
