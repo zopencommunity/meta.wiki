@@ -3,6 +3,10 @@ Add your topics here:
 
 
 # February 1, 2024
+
+Recording:
+[Igor Todorovski's Personal Room-20240201 1601-1](https://ibm.webex.com/ibm/ldr.php?RCID=b6d312432372fa7819d596be53657e35)	6vDBvxwv
+
 Add your topics here:
 * (Vignesh) For analytics & the OSV scanner, what if the users' systems didn't need to talk to a zopen site? Instead, we can add a verb, say `zopen amisecure`, and it'll generate a short block of text with tool & version numbers. Then, they paste it in a page in the zopen site and that calls the OSV API to get results. This'll allow us to cache status info of tool-version combos and do fewer calls overall. Can't remember... do we have more functionality than this planned for / currently done by the analytics?
 
