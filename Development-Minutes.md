@@ -23,10 +23,11 @@ Add your topics here:
 * Open Mainframe Project
   * Under evaluation (speaking with council reps)
     * Benefits: Bring in contributors from different organizations (interns), Drive broad industry awareness with the press and analysts, OMP takes all liability, they can fund the creation of a logo, paid zoom license/slack channel
-    * Downsides: Requires yearly re-validation, meetings every other week, share ownership with OMP, specific rules in place (code signing, licensing)
+    * Downsides: Requires yearly re-validation (typically a non-issue as long as you are active), meetings every other week (optional), share ownership with OMP, specific rules in place (code signing (cbttape does not code sign), licensing)
 
 * Meeting duration/timing/frequency:
   * Proposal to change the meeting to 1 hour earlier (for folks in India).
+   * 2 hours earlier and every other week.
 
 * Guild Meeting - Feb. 7
   
