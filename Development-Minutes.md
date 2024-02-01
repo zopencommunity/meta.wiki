@@ -8,6 +8,8 @@ Add your topics here:
 
 * UTF8 Git support:
   * Draft PR: https://github.com/ZOSOpenTools/gitport/pull/108
+  * __ae_autoconvert_state - does it persist on pthread create/spawn
+    * It persists on spawn, but not persist on new threads. The environment variable is used to determine the auto convert state.
 
 * Open Mainframe Project
   * Under evaluation (speaking with council reps)
