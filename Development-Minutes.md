@@ -1,9 +1,26 @@
 # Next
 Add your topics here:
+
+
+# February 1, 2024
+Add your topics here:
 * (Vignesh) For analytics & the OSV scanner, what if the users' systems didn't need to talk to a zopen site? Instead, we can add a verb, say `zopen amisecure`, and it'll generate a short block of text with tool & version numbers. Then, they paste it in a page in the zopen site and that calls the OSV API to get results. This'll allow us to cache status info of tool-version combos and do fewer calls overall. Can't remember... do we have more functionality than this planned for / currently done by the analytics?
 
+* UTF8 Git support:
+  * Draft PR: https://github.com/ZOSOpenTools/gitport/pull/108
+
+* Open Mainframe Project
+  * Under evaluation (speaking with council reps)
+    * Benefits: Bring in contributors from different organizations, Drive broad industry awareness with the press and analysts, OMP takes all liability, they can fund the creation of a logo, paid zoom license/slack channel
+    * Downsides: Requires yearly re-validation, meetings every other week, share ownership with OMP, specific rules in place (code signing, licensing)
+
+
+  
+
 # Jan 25, 2024
-Add your topics here:
+Recording: [Igor Todorovski's Personal Room-20240125 1618-1](https://ibm.webex.com/ibm/ldr.php?RCID=35364b86bf6929b2c13dcbfbcc9847e0)	pW6BR2Xh
+
+Topics:
 * Git UTF8 encoding/file tag
 * System-wide UTF8 - As a bare minimum, which areas need to add support, to allow this optional z/OS-native UTF8 ecosystem to grow
 (added by Vignesh; not attending this one, just wanted to bring this up; delete this note later)
