@@ -17,7 +17,7 @@
 * Handling tools that conflict with z/OS tools 
   * E.g. GNU make vs z/OS Make
   * Should we extend `zopen alt` to support selecting alternatives for native tools?
-
+* Should zopen includes descriptions of each tool?
 
 
 # February 1, 2024
