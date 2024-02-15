@@ -1,5 +1,21 @@
 # Next
-Add your topics here:
+
+# February 14, 2024
+
+
+* Upcoming tools/New Tools:
+  * Doxygen (Haritha) - we can now use it on zoslib to generate docs in z/OS
+  * Prompters (Lionel)
+  * osv-scanner
+* Open Mainframe Project update
+* Upgrading the default Go compiler to 1.21 in our CI/CD pipelines
+* Public facing zHW update
+* Vulnerability notifications - Progress update
+* Zopen Install Caveats
+* Handling tools that conflict with z/OS tools 
+  * E.g. GNU make vs z/OS Make
+  * Should we extend `zopen alt` to support selecting alternatives for native tools?
+
 
 
 # February 1, 2024
