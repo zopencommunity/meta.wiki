@@ -7,6 +7,8 @@
   * Doxygen (Haritha) - we can now use it on zoslib to generate docs in z/OS
   * Prompters (Lionel)
   * osv-scanner
+* Survey update
+* What major tools are we missing from here? https://formulae.brew.sh/analytics/install-on-request/365d/
 * Open Mainframe Project update
 * Upgrading the default Go compiler to 1.21 in our CI/CD pipelines
 * Public facing zHW update
