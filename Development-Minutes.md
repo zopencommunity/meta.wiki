@@ -10,6 +10,7 @@
 * Survey update
 * What major tools are we missing from here? https://formulae.brew.sh/analytics/install-on-request/365d/
 * Open Mainframe Project update
+* Adding additional CODEOWNERS (reviewers)
 * Upgrading the default Go compiler to 1.21 in our CI/CD pipelines
 * [Go compiler is 1.19 in CI?](https://github.com/ZOSOpenTools/gitlab-runnerport/actions/runs/7663310512/job/21585054816#step:5:759) Can we review & action these please, so upstreaming of GL can start :)
 * Public facing zHW update
@@ -18,7 +19,7 @@
 * Handling tools that conflict with z/OS tools 
   * E.g. GNU make vs z/OS Make
   * Should we extend `zopen alt` to support selecting alternatives for native tools?
-* Should zopen includes descriptions of each tool?
+* Should `zopen list` includes descriptions of each tool?
 * Workflows are getting automatically disabled on repos with no activity. Ex: https://github.com/ZOSOpenTools/zlibport/actions/workflows/bump.yml
 
 
