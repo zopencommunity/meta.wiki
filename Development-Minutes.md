@@ -12,6 +12,7 @@
 * Open Mainframe Project update
 * Try the zopen usage statistics
   * `export ZOPEN_BETA_FEATURES=1`
+  * `zopen upgrade meta -r` or `zopen init --refresh`
   * http://163.74.88.212:3000/
 * Adding additional CODEOWNERS (reviewers)
 * Upcoming meta release (0.8.2)
