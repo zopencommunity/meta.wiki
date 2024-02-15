@@ -11,6 +11,7 @@
 * What major tools are we missing from here? https://formulae.brew.sh/analytics/install-on-request/365d/
 * Open Mainframe Project update
 * Adding additional CODEOWNERS (reviewers)
+* Upcoming meta release (0.8.2)
 * Upgrading the default Go compiler to 1.21 in our CI/CD pipelines
 * [Go compiler is 1.19 in CI?](https://github.com/ZOSOpenTools/gitlab-runnerport/actions/runs/7663310512/job/21585054816#step:5:759) Can we review & action these please, so upstreaming of GL can start :)
 * Public facing zHW update
