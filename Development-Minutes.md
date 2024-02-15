@@ -10,6 +10,9 @@
 * Survey update
 * What major tools are we missing from here? https://formulae.brew.sh/analytics/install-on-request/365d/
 * Open Mainframe Project update
+* Try the zopen usage statistics
+  * `export ZOPEN_BETA_FEATURES=1`
+  * http://163.74.88.212:3000/
 * Adding additional CODEOWNERS (reviewers)
 * Upcoming meta release (0.8.2)
 * Upgrading the default Go compiler to 1.21 in our CI/CD pipelines
