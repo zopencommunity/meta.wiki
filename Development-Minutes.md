@@ -25,6 +25,7 @@
   * Should we extend `zopen alt` to support selecting alternatives for native tools?
 * Should `zopen list` includes descriptions of each tool?
 * Workflows are getting automatically disabled on repos with no activity. Ex: https://github.com/ZOSOpenTools/zlibport/actions/workflows/bump.yml
+  * https://stackoverflow.com/questions/67184368/prevent-scheduled-github-actions-from-becoming-disabled
 
 
 # February 1, 2024
