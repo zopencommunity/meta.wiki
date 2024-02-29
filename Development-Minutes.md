@@ -1,11 +1,13 @@
 # Next
 
 * Russell to demo zopen local installs
-* New Meta release
 * go 1.22 in CI (https://github.com/ZOSOpenTools/buildkiteport/pull/9)
 * Use [multi-gitter](https://github.com/lindell/multi-gitter) from CI to force-enable workflows in bulk:
     * No new workflow needed in all repos; just a command to run once in 50 days or so
     * https://docs.github.ink/en/rest/actions/workflows?apiVersion=2022-11-28#enable-a-workflow
+* New Meta release
+* Git 2.44
+* OMP Pitch - March 14
 
 # February 15, 2024
 
