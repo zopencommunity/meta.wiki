@@ -2,7 +2,7 @@
 
 # February 29, 2024
 
-[Recording](https://ibm.webex.com/ibm/ldr.php?RCID=74cda6455c2c358c26b17e263ba84bab)	NmnixjM5
+[View the Recording](https://ibm.webex.com/ibm/ldr.php?RCID=74cda6455c2c358c26b17e263ba84bab), Pass: NmnixjM5
 
 * Russell to demo zopen local installs
 * go 1.22 in CI (https://github.com/ZOSOpenTools/buildkiteport/pull/9)
