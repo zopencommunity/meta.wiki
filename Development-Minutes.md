@@ -1,5 +1,7 @@
 # Next Meeting topics
 
+* Troubleshoot gh cli's permission when invoked from an Action -https://github.com/ZOSOpenTools/meta/pull/606#issuecomment-1980028800
+
 # February 29, 2024
 
 [View the Recording](https://ibm.webex.com/ibm/ldr.php?RCID=74cda6455c2c358c26b17e263ba84bab), Pass: NmnixjM5
