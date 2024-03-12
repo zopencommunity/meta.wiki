@@ -1,5 +1,8 @@
 # Next Meeting topics
 
+* Upcoming Git change + Git 2.44
+* Neovim
+* OMP Pitch
 * Troubleshoot gh cli's permission when invoked from an Action -https://github.com/ZOSOpenTools/meta/pull/606#issuecomment-1980028800
 
 # February 29, 2024
