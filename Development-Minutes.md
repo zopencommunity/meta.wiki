@@ -1,5 +1,6 @@
 # Next Meeting topics
 
+* Preserving file tags discussion (in vim, nano, sed)
 * Upcoming Git change + Git 2.44
 * Neovim
 * OMP Pitch
