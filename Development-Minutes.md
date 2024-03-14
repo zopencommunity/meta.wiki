@@ -2,7 +2,7 @@
 
 * Preserving file tags discussion (in vim, nano, sed)
 * Upcoming Git change + Git 2.44
-* Neovim
+* Neovim/LSP discussion
 * OMP Pitch
 * Troubleshoot gh cli's permission when invoked from an Action -https://github.com/ZOSOpenTools/meta/pull/606#issuecomment-1980028800
 
