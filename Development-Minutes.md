@@ -1,6 +1,6 @@
 # Next Meeting topics
 
-* APAC Guild Call - Tuesday, March 19
+* APAC Guild Call - Tuesday, March 19, 5pm IST, 6:30am EST
 * Preserving file tags discussion (in vim, nano, sed)
 * Upcoming Git change + Git 2.44
 * Neovim/LSP discussion
