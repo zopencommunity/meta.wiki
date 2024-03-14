@@ -2,7 +2,9 @@
 
 * APAC Guild Call - Tuesday, March 19, 5pm IST, 6:30am EST
 * Preserving file tags discussion (in vim, nano, sed)
+  * Add toggle, checks for multi-threaded envs, rebase it
 * Upcoming Git change + Git 2.44
+  * https://github.com/ZOSOpenTools/gitport/issues/96#issuecomment-1992917206
 * Neovim/LSP discussion
 * OMP Pitch
 * Troubleshoot gh cli's permission when invoked from an Action -https://github.com/ZOSOpenTools/meta/pull/606#issuecomment-1980028800
