@@ -1,10 +1,15 @@
 # Next topics
 
 # March 28, 2024
-
+* https://github.com/orgs/ZOSOpenTools/discussions/438
+* VS Code Remote ssh plugin
+* zHW public facing - Erik, Vignesh to beta test
+* Go 1.22 - Update CI/dev sandbox
 * Git change + Git 2.44 now in
   * https://github.com/ZOSOpenTools/gitport/issues/96#issuecomment-1992917206
 * OMP Onboarding - Call - Thursday, April 11, 2024 from 2:00 PM to 3:00 PM EST
+  * Invite Russell, Anthony
+* _ENCODE_FILE_NEW/_ENCODE_FILE_EXISTING documetnation
 * Saving/Restoring file tags in compression/archiving tools:
   * Gzip (mostly done), Unzip (in progress), Tar (not done), bzip2
 * Next Guild Call:
