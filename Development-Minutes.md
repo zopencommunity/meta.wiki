@@ -6,12 +6,12 @@
   * https://github.com/ZOSOpenTools/gitport/issues/96#issuecomment-1992917206
 * OMP Onboarding - Call
 * Saving/Restoring file tags in compression/archiving tools:
-  * Gzip (mostly done), Unzip (in progress), Tar (not done), bzip2 
+  * Gzip (mostly done), Unzip (in progress), Tar (not done), bzip2, others
 * Next Guild Call:
   * V8 Javascript engine demo - John
   * Demo of new meta enhancements - Russell
-  * Anyone else
-  * Vim LSP demo - Igor
+  * Anyone else interested?
+  * Vim LSP/plugins demo - Igor
 * Outstanding PRs:
   * https://github.com/ZOSOpenTools/meta/pulls
 
