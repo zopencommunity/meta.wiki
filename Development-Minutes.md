@@ -4,7 +4,7 @@
 
 * Git change + Git 2.44 now in
   * https://github.com/ZOSOpenTools/gitport/issues/96#issuecomment-1992917206
-* OMP Onboarding - Call
+* OMP Onboarding - Call - Thursday, April 11, 2024 from 2:00 PM to 3:00 PM EST
 * Saving/Restoring file tags in compression/archiving tools:
   * Gzip (mostly done), Unzip (in progress), Tar (not done), bzip2
 * Next Guild Call:
