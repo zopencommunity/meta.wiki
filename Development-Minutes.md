@@ -1,5 +1,20 @@
 # Next topics
 
+# March 28, 2024
+
+* Git change + Git 2.44 now in
+  * https://github.com/ZOSOpenTools/gitport/issues/96#issuecomment-1992917206
+* OMP Onboarding - Call
+* Saving/Restoring file tags in compression/archiving tools:
+  * Gzip (mostly done), Unzip (in progress), Tar (not done), bzip2 
+* Next Guild Call:
+  * V8 Javascript engine demo - John
+  * Demo of new meta enhancements - Russell
+  * Anyone else
+  * Vim LSP demo - Igor
+* Outstanding PRs:
+  * https://github.com/ZOSOpenTools/meta/pulls
+
 # March 14, 2024
 
 [Recording](https://ibm.webex.com/ibm/ldr.php?RCID=036cff5c6a68a2aeed01a5f8b680e885) Pass: xZHMRsb7
