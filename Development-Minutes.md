@@ -1,5 +1,11 @@
 # Next topics
 
+# April 10
+* Next guild meeting
+  * V8 port
+* zoslib
+  * Heuristic for untagged files
+
 # March 28, 2024
 * https://github.com/orgs/ZOSOpenTools/discussions/438
 * VS Code Remote ssh plugin
