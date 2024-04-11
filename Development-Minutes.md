@@ -17,6 +17,8 @@ CEE3728S The use of a function, which is not supported by this release of Langua
 ```
 * zoslib
   * Heuristic for untagged files
+* Curl/Java (Jenkins) on capturing stdout
+  https://github.com/ZOSOpenTools/curlport/issues/26
 * `iden` information for tools: https://github.com/ZOSOpenTools/meta/pull/750
 
 
