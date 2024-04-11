@@ -5,7 +5,8 @@
   * V8 port
   * New zopen features
   * Vim LSP support
-* Go 1.22
+* Go 1.22:
+  * /usr/lpp/IBM/cvg/v1r22/go/bin on dev machine
 * zoslib
   * Heuristic for untagged files
 * `iden` information for tools: https://github.com/ZOSOpenTools/meta/pull/750
