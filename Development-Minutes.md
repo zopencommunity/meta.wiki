@@ -1,6 +1,8 @@
 # Next topics
 
 # April 10
+
+[Recording](https://ibm.webex.com/ibm/ldr.php?RCID=e96d91dad2d73e0a237befa66c2f92cf)	pass: bGcyrzK3
 * Next guild meeting topics
   * V8 port
   * New zopen features
