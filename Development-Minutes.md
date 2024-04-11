@@ -3,8 +3,13 @@
 # April 10
 * Next guild meeting
   * V8 port
+  * New zopen features
+  * Vim LSP support
+* Go 1.22
 * zoslib
   * Heuristic for untagged files
+* `iden` information for tools: https://github.com/ZOSOpenTools/meta/pull/750
+
 
 # March 28, 2024
 * https://github.com/orgs/ZOSOpenTools/discussions/438
