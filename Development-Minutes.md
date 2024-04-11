@@ -7,7 +7,9 @@
   * Vim LSP support
 * Go 1.22 on dev sandbox and CI machine:
   * /usr/lpp/IBM/cvg/v1r22/go/bin on dev machine
-* Seeing this on v2r4:
+* Murex - a shell written in Go
+  * CI/CD - Joon will create the repo contents
+* Seeing this on v2r4 - limit it to run on v2r5 CI machines
 ```
 /jenkins/workspace/Port-Build/godsect/godsect
 go version go1.22.2 zos/s390x
@@ -20,6 +22,9 @@ CEE3728S The use of a function, which is not supported by this release of Langua
 * Curl/Java (Jenkins) on capturing stdout
   https://github.com/ZOSOpenTools/curlport/issues/26
 * `iden` information for tools: https://github.com/ZOSOpenTools/meta/pull/750
+* Notifications for vulnerabilities:
+  * Ideas: mailing list / discussions
+  * Using containers can help with pulling back releases
 
 
 # March 28, 2024
