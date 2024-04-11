@@ -5,8 +5,16 @@
   * V8 port
   * New zopen features
   * Vim LSP support
-* Go 1.22:
+* Go 1.22 on dev sandbox and CI machine:
   * /usr/lpp/IBM/cvg/v1r22/go/bin on dev machine
+* Seeing this on v2r4:
+```
+/jenkins/workspace/Port-Build/godsect/godsect
+go version go1.22.2 zos/s390x
+CEE3728S The use of a function, which is not supported by this release of Language Environment was detected.
+         From entry point _rt0_s390x_zos at compile unit offset +00000000266B57C4 at entry offset +000000000000137C at address 00000000266B57C4.
+***ERROR: Make (minimal) failed. Log: /jenkins/workspace/Port-
+```
 * zoslib
   * Heuristic for untagged files
 * `iden` information for tools: https://github.com/ZOSOpenTools/meta/pull/750
