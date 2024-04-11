@@ -1,7 +1,7 @@
 # Next topics
 
 # April 10
-* Next guild meeting
+* Next guild meeting topics
   * V8 port
   * New zopen features
   * Vim LSP support
