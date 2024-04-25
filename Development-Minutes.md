@@ -1,5 +1,22 @@
 # Next topics
 
+# April 24
+
+* Next Guild will be APAC - anyone interested?
+* Website discussion https://zosopentools.org/. Subdomains? 
+  * ci.zosopentools.org for CI
+  * stats.zosopentools.org for analytics
+* CI machines being upgrade to 2.5 and 3.1
+* zoslib changes: https://github.com/ibmruntimes/zoslib/pull/58
+* Improving security - OpenSSF:
+  * OpenSSF - https://github.com/ZOSOpenTools
+  * Enable static scanning/vulnerability scanning
+    * John Mertic suggested https://www.sonarsource.com/open-source-editions/
+      * Github action: https://github.com/marketplace/actions/sonarcloud-scan
+    * CodeQL: https://docs.github.com/en/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning-with-codeql
+    * Integrate our own? cppcheck for C/C++ apps, https://github.com/dominikh/go-tools for Go? 
+
+
 # April 10
 
 [Recording](https://ibm.webex.com/ibm/ldr.php?RCID=e96d91dad2d73e0a237befa66c2f92cf)	pass: bGcyrzK3
