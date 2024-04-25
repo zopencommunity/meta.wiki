@@ -8,6 +8,8 @@
   * stats.zosopentools.org for analytics
 * CI machines being upgrade to 2.5 and 3.1
 * zoslib changes: https://github.com/ibmruntimes/zoslib/pull/58
+* New tools in the works?
+  * 
 * Improving security - OpenSSF:
   * OpenSSF - https://github.com/ZOSOpenTools
   * Enable static scanning/vulnerability scanning
