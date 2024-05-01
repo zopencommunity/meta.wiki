@@ -3,13 +3,21 @@
 # April 24
 
 * Next Guild will be APAC - anyone interested?
+  * Let Haritha know, targeting Mid to late May. 5:30pm IST or 6pm IST
 * Website discussion https://zosopentools.org/. Subdomains? 
   * ci.zosopentools.org for CI
   * stats.zosopentools.org for analytics
 * CI machines being upgrade to 2.5 and 3.1
 * zoslib changes: https://github.com/ibmruntimes/zoslib/pull/58
 * New tools in the works?
-  * 
+  * Murex 
+  * Grafana - able to build it, needs help testing it
+  * Wireguard-go - wharf errors when building
+  * fx - wharf has some errors building - json viewer
+  * s5cmd  - Joon was able to build it cleanly with Wharf
+  * Boost - got it built with a few libraries, cleaning up code - basing on Garidhar's contributions
+  * Zip/Unzip - saving and restoring file tags
+  * cppcheck - static scanning
 * Improving security - OpenSSF:
   * OpenSSF - https://github.com/ZOSOpenTools
   * Enable static scanning/vulnerability scanning
