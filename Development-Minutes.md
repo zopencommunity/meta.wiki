@@ -1,5 +1,7 @@
 # Next topics
 
+* Discuss: https://github.com/ZOSOpenTools/gawkport/issues/23
+
 # April 24
 
 * Next Guild will be APAC - anyone interested?
