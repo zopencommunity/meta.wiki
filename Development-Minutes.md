@@ -1,6 +1,9 @@
 # Next topics
 
 * Discuss: https://github.com/ZOSOpenTools/gawkport/issues/23
+* New zopen installer
+* Grafana
+
 
 # April 24
 
