@@ -3,9 +3,14 @@
 May 9
 
 * https://github.com/ZOSOpenTools/pythonport/issues/4
+  * Enhance zopen to filter out comp_* and potentially change name from comp_ to check_
 * Discuss: https://github.com/ZOSOpenTools/gawkport/issues/23
+  * Document overlaps in z/OS Open Tools vs /bin tools
+  * BPXWUNIX requires exports as key/value pair
+  * Discussion: https://github.com/orgs/ZOSOpenTools/discussions/756
+  * for non-interactive sessions, potentially suppress output
 * New zopen installer
-* Grafana
+* Grafana - start of new week availability - potential for exposing z/OS statistics in Grafana
 * Form to request z/OS system access -  https://community.ibm.com/zsystems/form/zos-program/ 
 
 
