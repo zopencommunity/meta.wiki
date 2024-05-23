@@ -3,18 +3,26 @@ May 23
 * Open Mainframe Project status
   * z/OS is trademarked. We cannot use z/OS or Z.
   * Name change and poll - starting with discord a filtered down list from discord https://discord.com/channels/880322471608344597/1144004073390100601/1243020969539272704
+   Chatting with our trademark team, because of the IBM mark 'z/OS', having the project name as 'z/OS Open Tools' is in violation of the trademark policies from IBM. We could adjust to something like 'Open Tools for z/OS', or even pick an entirely new name. Let me know what you'd prefer
 * Georgia Tech internships
   * Kepler to work on security - https://github.com/ZOSOpenTools/meta/pull/765#pullrequestreview-2073854728
   * Dian to work on AI integration
   * If you want to join their discord to help with mentoring, let me know
 * Upcoming IBM Product (SMP/E deliverable of 8 tools)
+  * Priorities from Gary: reliability, security, stability, performance
+  * z/OS man does not support open source man pages - provide man in future versions
+  * man-db should honour USS man pages - perhaps z/OS man should be enhanced to support both USS and groff format
+    * could be handled through a converter, man-db can also be updated to understand the USS format 
 * Grafana and Murex now available - Thanks Joon
 
 Outstanding work:
 * Enhancements to zopen to be aware of IBM product
   * zopen install to check for IBM product in the file system (can be skipped with a toggle, --ignore-oef)
+  * Lionel: do not add extra logic to consider OEF tools, users installing the tools should manage them themselves
+  * 
 * Change comp_* to check_*
   * Enhance zopen to filter out comp_* and potentially change name from comp_ to check_
+  * metadata change to be able to filter out in regular installs
 * Mechanism to toggle z/OS tools vs z/OS Open Tools (GNU Make vs /bin/make, GNU Awk vs /bin/awk)
 * Discuss: https://github.com/ZOSOpenTools/gawkport/issues/23
   * Document overlaps in z/OS Open Tools vs /bin tools
