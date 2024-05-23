@@ -1,4 +1,25 @@
-# Next topics
+May 23
+
+* Open Mainframe Project status
+  * Name change and poll
+* Georgia Tech internships
+  * Kepler to work on security
+  * Dian to work on AI integration
+* Upcoming IBM SMP/E
+  * Enhancements to zopen to be aware of IBM SMP/E
+
+Outstanding work:
+* Change comp_* to check_*
+  * Enhance zopen to filter out comp_* and potentially change name from comp_ to check_
+* Mechanism to toggle z/OS tools vs z/OS Open Tools (GNU Make vs /bin/make, GNU Awk vs /bin/awk)
+* Discuss: https://github.com/ZOSOpenTools/gawkport/issues/23
+  * Document overlaps in z/OS Open Tools vs /bin tools
+  * BPXWUNIX requires exports as key/value pair
+  * Discussion: https://github.com/orgs/ZOSOpenTools/discussions/756
+  * for non-interactive sessions, potentially suppress output
+* New zopen installer
+* Grafana - start of new week availability - potential for exposing z/OS statistics in Grafana
+* Form to request z/OS system access -  https://community.ibm.com/zsystems/form/zos-program/
 
 May 9
 
