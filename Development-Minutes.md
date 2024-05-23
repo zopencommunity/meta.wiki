@@ -1,14 +1,18 @@
 May 23
 
 * Open Mainframe Project status
-  * Name change and poll
+  * z/OS is trademarked. We cannot use z/OS or Z.
+  * Name change and poll - starting with discord a filtered down list from discord https://discord.com/channels/880322471608344597/1144004073390100601/1243020969539272704
 * Georgia Tech internships
-  * Kepler to work on security
+  * Kepler to work on security - https://github.com/ZOSOpenTools/meta/pull/765#pullrequestreview-2073854728
   * Dian to work on AI integration
-* Upcoming IBM SMP/E
-  * Enhancements to zopen to be aware of IBM SMP/E
+  * If you want to join their discord to help with mentoring, let me know
+* Upcoming IBM Product (SMP/E deliverable of 8 tools)
+* Grafana and Murex now available - Thanks Joon
 
 Outstanding work:
+* Enhancements to zopen to be aware of IBM product
+  * zopen install to check for IBM product in the file system (can be skipped with a toggle, --ignore-oef)
 * Change comp_* to check_*
   * Enhance zopen to filter out comp_* and potentially change name from comp_ to check_
 * Mechanism to toggle z/OS tools vs z/OS Open Tools (GNU Make vs /bin/make, GNU Awk vs /bin/awk)
@@ -18,8 +22,7 @@ Outstanding work:
   * Discussion: https://github.com/orgs/ZOSOpenTools/discussions/756
   * for non-interactive sessions, potentially suppress output
 * New zopen installer
-* Grafana - start of new week availability - potential for exposing z/OS statistics in Grafana
-* Form to request z/OS system access -  https://community.ibm.com/zsystems/form/zos-program/
+* z/OS system access
 
 May 9
 
