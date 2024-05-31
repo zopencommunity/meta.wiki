@@ -1,4 +1,9 @@
-May 23
+# June 6
+
+* Fix https://github.com/ZOSOpenTools/meta/actions/workflows/enable_disabled_workflow.yml
+* Language server for an IDE, and a candidate IDE for proper remote dev support
+
+# May 23
 
 * Open Mainframe Project status
   * z/OS is trademarked. We cannot use z/OS or Z.
@@ -32,7 +37,7 @@ Outstanding work:
 * New zopen installer
 * z/OS system access
 
-May 9
+# May 9
 
 * https://github.com/ZOSOpenTools/pythonport/issues/4
   * Enhance zopen to filter out comp_* and potentially change name from comp_ to check_
