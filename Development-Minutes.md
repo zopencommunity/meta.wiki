@@ -1,7 +1,6 @@
 # June 6
 
 * Fix https://github.com/ZOSOpenTools/meta/actions/workflows/enable_disabled_workflow.yml
-* Language server for an IDE, and a candidate IDE for proper remote dev support
 
 # May 23
 
