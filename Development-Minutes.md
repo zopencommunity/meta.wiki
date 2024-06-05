@@ -1,6 +1,13 @@
 # June 6
 
+* New release of meta package?
+  * zopen audit
+  * zopen config
+  * zopen-config fixes
+  * zopen-config enhancements
+* Website additions
 * Fix https://github.com/ZOSOpenTools/meta/actions/workflows/enable_disabled_workflow.yml
+* OMP and z/OS Open Tools name
 
 # May 23
 
