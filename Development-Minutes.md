@@ -1,23 +1,35 @@
 # June 6
 
 * OMP and z/OS Open Tools name
-* Prometheus released
+* Prometheus released, or VictoriaMetrics as an alternative, 
+* node-exporter
 * Updates to core tools
   * Find/Grep (leaking open file descriptors)
 * Go tools
- * [fx](https://fx.wtf/) - A terminal JSON viewer + processor
- * [s5cmd](https://github.com/peak/s5cmd) -  A parallel S3 and local filesystem execution tool.
- * [murex](https://murex.rocks/) - A modern shell written in Go
- * [grafana](https://github.com/grafana/grafana)
+  * [fx](https://fx.wtf/) - A terminal JSON viewer + processor
+  * [s5cmd](https://github.com/peak/s5cmd) -  A parallel S3 and local filesystem execution tool.
+  * [murex](https://murex.rocks/) - A modern shell written in Go
+  * [grafana](https://github.com/grafana/grafana)
 * New release of meta package?
   * zopen audit
   * zopen config
   * zopen-config fixes
   * zopen-config enhancements
+* remove meta release and point to metaport instead
+  * simplifies maintenance
+* Best practices
+  * Gary's conflicting tools:
+    coretutils, diffutils, findutils, gawk, grep, libiconv, moreutils, sed, tar
+* OEF:
+  * zstd, gzip considered, bzip2 for library compression
+  * Lionel: no trademark in z/OS for IBM Open Enterprise Foundation for z/OS
 * Website additions
   * https://zosopentools.org/#/newly_released
   * https://zosopentools.org/#/Vulnerabilities
 * Fix https://github.com/ZOSOpenTools/meta/actions/workflows/enable_disabled_workflow.yml
+  * Potential solution: run in Jenkins CI
+  * Separate script for this, not in docupdate.sh
+  * TODO: provide access for external users 
 
 
 # May 23
