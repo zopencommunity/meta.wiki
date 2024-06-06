@@ -1,13 +1,24 @@
 # June 6
 
+* OMP and z/OS Open Tools name
+* Prometheus released
+* Updates to core tools
+  * Find/Grep (leaking open file descriptors)
+* Go tools
+ * [fx](https://fx.wtf/) - A terminal JSON viewer + processor
+ * [s5cmd](https://github.com/peak/s5cmd) -  A parallel S3 and local filesystem execution tool.
+ * [murex](https://murex.rocks/) - A modern shell written in Go
+ * [grafana](https://github.com/grafana/grafana)
 * New release of meta package?
   * zopen audit
   * zopen config
   * zopen-config fixes
   * zopen-config enhancements
 * Website additions
+  * https://zosopentools.org/#/newly_released
+  * https://zosopentools.org/#/Vulnerabilities
 * Fix https://github.com/ZOSOpenTools/meta/actions/workflows/enable_disabled_workflow.yml
-* OMP and z/OS Open Tools name
+
 
 # May 23
 
