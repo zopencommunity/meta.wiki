@@ -1,3 +1,7 @@
+# June 19
+
+* Shaping a new code editor to natively accept Z
+
 # June 6
 
 * OMP and z/OS Open Tools name
