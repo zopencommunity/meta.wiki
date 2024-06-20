@@ -1,6 +1,18 @@
 # June 19
 
 * Shaping a new code editor to natively accept Z
+* Latest updates - https://github.com/orgs/ZOSOpenTools/discussions/788
+* Paths with EBCDIC National characters represented as UTF-8 rather than EBCDIC after git
+* altbin path
+  * Proposal: add zot_ or g suffix (if gnu) to all files colliding with bin 
+  
+* Meta packages
+  * Any concern with removing https://github.com/ZOSOpenTools/meta/releases?
+* Core tool updates:
+  * Sudo
+  * Boost
+Discussions:
+* https://github.com/orgs/ZOSOpenTools/discussions/814
 
 # June 6
 
