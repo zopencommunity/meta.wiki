@@ -5,7 +5,6 @@
 * Paths with EBCDIC National characters represented as UTF-8 rather than EBCDIC after git
 * altbin path
   * Proposal: add zot_ or g suffix (if gnu) to all files colliding with bin 
-  
 * Meta packages
   * Any concern with removing https://github.com/ZOSOpenTools/meta/releases?
 * Core tool updates:
