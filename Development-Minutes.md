@@ -6,7 +6,12 @@
 * zopen poll
   * Considering providing a mirror under ibm.com or ibm.net to avoid punching a firewall.
   * Would open mainframe project hosted mirror be sufficient?
-
+* Next Guild meeting potential topics:
+  * Keplar from GT has agreed to demo the zopen audit enhancements - prefers to demo betwen July 7-20 - we'll aim to do the APAC and
+  * What's to come (static scanning, vulnerability scanning, signing our assets with gpg, enabling mandatory code signing) - Haritha or I   
+  * Latest zopen updates - 
+  * Tool updates (boost, etc) - Haritha and I can cover this. 
+  * Go ports like Grafana and Prometheus
 
 # June 19
 
