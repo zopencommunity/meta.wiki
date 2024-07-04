@@ -1,3 +1,13 @@
+# July 4
+
+* How we're handling packages that collide with z/OS UNIX tools under /bin/ [#825](https://github.com/orgs/ZOSOpenTools/discussions/825)
+* Meta packages
+  * Removing https://github.com/ZOSOpenTools/meta/releases in favor of metaport
+* zopen poll
+  * Considering providing a mirror under ibm.com or ibm.net to avoid punching a firewall.
+  * Would open mainframe project hosted mirror be sufficient?
+
+
 # June 19
 
 * Shaping a new code editor to natively accept Z
