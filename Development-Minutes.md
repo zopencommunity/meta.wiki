@@ -4,10 +4,13 @@
 * Meta packages
   * Removing https://github.com/ZOSOpenTools/meta/releases in favor of metaport
 * zopen poll
-  * Considering providing a mirror under ibm.com or ibm.net to avoid punching a firewall.
+  * Considering providing a trusted mirror under ibm.com or ibm.net to avoid punching a firewall.
+    * Gary: ibm.com preferred
   * Would open mainframe project hosted mirror be sufficient?
+    * https://openmainframeproject.org/
+  * Would you prefer to mirror into a jump server that has access to the internet - vetting
 * Next Guild meeting potential topics:
-  * Keplar from GT has agreed to demo the zopen audit enhancements - prefers to demo betwen July 7-20 - we'll aim to do the APAC and
+  * Keplar from GT has agreed to demo the zopen audit enhancements - prefers to demo between July 7-20 - we'll aim to do the APAC and
   * What's to come (static scanning, vulnerability scanning, signing our assets with gpg, enabling mandatory code signing) - Haritha or I   
   * Latest zopen updates - Russell?
   * Tool updates (boost, etc) - Haritha and I can cover this. 
