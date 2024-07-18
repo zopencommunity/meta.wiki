@@ -1,3 +1,11 @@
+# July 18
+
+* Upcoming Guild Meeting - July 23 at 10am EST - to be scheduled
+* New Poll:  https://app.sli.do/event/aCkEVLm7mZ6Cz5UMSYqfbQ
+* Another poll on access: https://docs.google.com/forms/d/e/1FAIpQLSduwzivmeNnjdMiQK-pOx4IEZKvLHWIyoY42pSahErm_A40Nw/viewform?usp=sf_link .
+* Meta packages
+  * Removing https://github.com/ZOSOpenTools/meta/releases in favor of metaport
+
 # July 4
 
 * How we're handling packages that collide with z/OS UNIX tools under /bin/ [#825](https://github.com/orgs/ZOSOpenTools/discussions/825)
