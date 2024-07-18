@@ -1,10 +1,21 @@
 # July 18
 
 * Upcoming Guild Meeting - July 23 at 10am EST - to be scheduled
+  * Zopen Audit
+  * Zopen Config
+  * New web pages
+  * Demos
+* New Tools / Fixes
+  * Hugo: [The world's fastest framework for building websites](https://gohugo.io/)
+  * Fixes to git and coreutils related to PARMLIB vars in filesystem
 * New Poll:  https://app.sli.do/event/aCkEVLm7mZ6Cz5UMSYqfbQ
-* Another poll on access: https://docs.google.com/forms/d/e/1FAIpQLSduwzivmeNnjdMiQK-pOx4IEZKvLHWIyoY42pSahErm_A40Nw/viewform?usp=sf_link .
+* Another poll on access (to be released): https://docs.google.com/forms/d/e/1FAIpQLSduwzivmeNnjdMiQK-pOx4IEZKvLHWIyoY42pSahErm_A40Nw/viewform?usp=sf_link .
 * Meta packages
-  * Removing https://github.com/ZOSOpenTools/meta/releases in favor of metaport
+* Enhanced Security and Verification
+  * Signing and Verifying binaries: Integrating GPG in the zopen package manager to ensure the authenticity and integrity of binaries. (near term)
+  * Securing Git Commits: Implementing GPG signing for git commits to verify the identity of the commit author and maintain the integrity of the codebase. (near term)
+  * Source code static-scanning:  Investigating and implementing static scanning tools such as Cppcheck and CodeQL to enhance code quality and security. (mid term)
+  * Enabling fuzz testing – Using Hongfuzz, a security-oriented, feedback-driven, and easy-to-use fuzzing tool, to detect and address vulnerabilities.
 
 # July 4
 
