@@ -6,8 +6,12 @@
   * New web pages
   * Demos
 * New Tools / Fixes
-  * Hugo: [The world's fastest framework for building websites](https://gohugo.io/)
+  * Hugo: [The world's fastest framework for building websites](https://gohugo.io/) - upcoming
   * Fixes to git and coreutils related to PARMLIB vars in filesystem
+  * "too many files open" fixes in coreutils
+  * Grep built with pcre support
+  * Various c3270 fixes
+  * Ninja updated
 * New Poll:  https://app.sli.do/event/aCkEVLm7mZ6Cz5UMSYqfbQ
 * Another poll on access (to be released): https://docs.google.com/forms/d/e/1FAIpQLSduwzivmeNnjdMiQK-pOx4IEZKvLHWIyoY42pSahErm_A40Nw/viewform?usp=sf_link .
 * Meta packages
