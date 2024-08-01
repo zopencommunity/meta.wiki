@@ -1,6 +1,12 @@
+# Aug 1
+
+* GPG integration in zopen discussion
+* System pre-req checks in zopen
+* Zopen Audit - next steps
+
 # July 18
 
-# Gary - iconv is the most important tool
+* Gary - iconv is the most important tool
   * Look into iconv issue with zopen: https://github.com/ZOSOpenTools/meta/issues/614
 * OEF - add iconv?
 * Upcoming Guild Meeting - July 23 at 10am EST - to be scheduled
