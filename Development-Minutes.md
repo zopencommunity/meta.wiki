@@ -1,8 +1,22 @@
 # Aug 1
 
+![image](https://github.com/user-attachments/assets/3a3a0751-0ce4-4699-90b8-a5553240a399)
+* Vim dataset support: https://github.com/orgs/ZOSOpenTools/discussions/843
 * GPG integration in zopen discussion
-* System pre-req checks in zopen
+* System pre-req checks in zopen - https://github.com/ZOSOpenTools/meta/pull/844
+  * OS Level
+  * Presence of /proc filesystem
+  * /dsfs?
+  * Check for specific commands in environment
+  * Custom pre-req checks specific for tool
+* Support for air-gapped environment - poll - https://docs.google.com/forms/d/e/1FAIpQLSduwzivmeNnjdMiQK-pOx4IEZKvLHWIyoY42pSahErm_A40Nw/viewform?usp=sf_link 
 * Zopen Audit - next steps
+* Tools in progress
+  * Procps (add docs for /proc - https://www.ibm.com/docs/en/zos/3.1.0?topic=system-creating-proc-file)
+  * Emacs
+  * Boost (additional components) - will create a poll to help prioritize remaining libraries (40 available now, ~60 remaining)
+  * Hongfuzz (longer term)
+
 
 # July 18
 
