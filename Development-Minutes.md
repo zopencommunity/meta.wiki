@@ -3,9 +3,15 @@
 * New Tools/Libraries
   * Dialog - https://invisible-island.net/dialog/#screenshot
   * Emacs (coming this week)
+* Describe the differences between GNU tools and z/OS tools
+  * Document them first
+  * Use it as a way to label quality of the port
+  * Then prioritize
+* What GNU tools that have z/OS equivalents are important
+  * Gary: Awk, diff, find, tar, sed, coreutils (ls)
 * Should we port rpm?
 * Pull request templates: https://github.com/ZOSOpenTools/meta/issues/838
-* Prioritization of issues: https://github.com/ZOSOpenTools/meta/issues
+* Prioritization of issues: https://github.com/ZOSOpenTools/meta/issues, https://github.com/ZOSOpenTools/metaport/issues
 * Upcoming tools
   * Procps (add docs for /proc - https://www.ibm.com/docs/en/zos/3.1.0?topic=system-creating-proc-file)
   * Hongfuzz (longer term)
