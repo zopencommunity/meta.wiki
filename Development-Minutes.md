@@ -1,3 +1,17 @@
+# August 14
+
+* Pull request templates: https://github.com/ZOSOpenTools/meta/issues/838
+* Prioritization of issues: https://github.com/ZOSOpenTools/meta/issues
+* New Tools/Libraries
+  * Dialog
+  * Emacs
+* Upcoming tools
+  * Procps (add docs for /proc - https://www.ibm.com/docs/en/zos/3.1.0?topic=system-creating-proc-file)
+  * Hongfuzz (longer term)
+* System pre-req checks in zopen - https://github.com/ZOSOpenTools/meta/pull/844
+* GPG integration in zopen discussion
+
+
 # Aug 1
 
 ![image](https://github.com/user-attachments/assets/3a3a0751-0ce4-4699-90b8-a5553240a399)
