@@ -1,16 +1,16 @@
 # August 14
 
+* New Tools/Libraries
+  * Dialog - https://invisible-island.net/dialog/#screenshot
+  * Emacs (coming this week)
+* Should we port rpm?
 * Pull request templates: https://github.com/ZOSOpenTools/meta/issues/838
 * Prioritization of issues: https://github.com/ZOSOpenTools/meta/issues
-* New Tools/Libraries
-  * Dialog
-  * Emacs
 * Upcoming tools
   * Procps (add docs for /proc - https://www.ibm.com/docs/en/zos/3.1.0?topic=system-creating-proc-file)
   * Hongfuzz (longer term)
 * System pre-req checks in zopen - https://github.com/ZOSOpenTools/meta/pull/844
 * GPG integration in zopen discussion
-
 
 # Aug 1
 
