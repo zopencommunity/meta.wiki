@@ -1,4 +1,4 @@
-# August 14
+# August 29
 
 * Min arch level for builds? Currently Arch(10) - zEC12
   * We plan to move up to 2.5, min supported arch is z13
