@@ -1,9 +1,11 @@
 # August 14
 
 * Min arch level for builds? Currently Arch(10) - zEC12
+  * We plan to move up to 2.5, min supported arch is z13
+* Prioritization of issues: https://github.com/ZOSOpenTools/meta/issues, https://github.com/ZOSOpenTools/metaport/issues
 * CodeRabbit - https://github.com/orgs/ZOSOpenTools/discussions/840
 * Emacs released
-* Prioritization of issues: https://github.com/ZOSOpenTools/meta/issues, https://github.com/ZOSOpenTools/metaport/issues
+* New dataset I/O library: https://github.com/ZOSOpenTools/libdio
 * Enabling tracing for profiling / debugging
 
 # August 14
