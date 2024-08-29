@@ -1,5 +1,6 @@
 # August 14
 
+* Min arch level for builds? Currently Arch(10) - zEC12
 * CodeRabbit - https://github.com/orgs/ZOSOpenTools/discussions/840
 * Emacs released
 * Prioritization of issues: https://github.com/ZOSOpenTools/meta/issues, https://github.com/ZOSOpenTools/metaport/issues
