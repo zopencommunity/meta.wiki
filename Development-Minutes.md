@@ -7,6 +7,11 @@
 * Emacs released
 * New dataset I/O library: https://github.com/ZOSOpenTools/libdio
 * Enabling tracing for profiling / debugging
+* Guild Meetings
+  * Special Guild Meeting planned (Editor Edition)
+  * And a regular guild meeting:
+    * Covering GPG zopen integration, system pre-reqs, profiling?
+* OMP updates
 
 # August 14
 
