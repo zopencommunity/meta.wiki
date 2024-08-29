@@ -14,6 +14,7 @@
     * Covering GPG zopen integration, system pre-reqs, profiling?
 * OMP updates
 * Generating a changelog for each release
+* Gary: update override-zos-tools to exclude certain tools
 
 # August 14
 
