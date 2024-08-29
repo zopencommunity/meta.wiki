@@ -2,6 +2,7 @@
 
 * Min arch level for builds? Currently Arch(10) - zEC12
   * We plan to move up to 2.5, min supported arch is z13
+  * Can we distribute multiple releases for each port (one at the latest arch, one at the min supported arch level)
 * Prioritization of issues: https://github.com/ZOSOpenTools/meta/issues, https://github.com/ZOSOpenTools/metaport/issues
 * CodeRabbit - https://github.com/orgs/ZOSOpenTools/discussions/840
 * Emacs released
@@ -12,6 +13,7 @@
   * And a regular guild meeting:
     * Covering GPG zopen integration, system pre-reqs, profiling?
 * OMP updates
+* Generating a changelog for each release
 
 # August 14
 
