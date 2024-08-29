@@ -1,5 +1,12 @@
 # August 14
 
+* CodeRabbit - https://github.com/orgs/ZOSOpenTools/discussions/840
+* Emacs released
+* Prioritization of issues: https://github.com/ZOSOpenTools/meta/issues, https://github.com/ZOSOpenTools/metaport/issues
+* Enabling tracing for profiling / debugging
+
+# August 14
+
 * New Tools/Libraries
   * Dialog - https://invisible-island.net/dialog/#screenshot
   * Emacs (coming this week)
