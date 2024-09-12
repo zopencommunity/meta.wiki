@@ -1,3 +1,14 @@
+# September 12
+
+* OMP update
+* Prioritization of meta issues: https://github.com/ZOSOpenTools/meta/issues, https://github.com/ZOSOpenTools/metaport/issues
+* New dataset I/O library-enabled editors
+* Guild Meetings
+  * And a regular guild meeting:
+    * Covering GPG zopen integration, system pre-reqs, profiling?
+* Generating a changelog for each release
+* Gary: update override-zos-tools to exclude certain tools
+
 # August 29
 
 * Min arch level for builds? Currently Arch(10) - zEC12
