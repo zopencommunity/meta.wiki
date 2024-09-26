@@ -1,5 +1,25 @@
 # September 12
 
+* OMP update:
+  * z/OS Open Tools changed to zopen community
+  * Official announcement will be done at IBM TechXchange
+* Issue Templates and automatic severity labeling:
+  * https://github.com/zopencommunity/meta/pull/861
+* GPG integration into zopen (Haritha - will demo in APAC call)
+* Recent blog postings:
+  * Tracing with Clang: https://igortodorovskiibm.github.io/blog/2024/09/19/tracing/
+  * GPG: https://tectales.wordpress.com/2024/09/25/fortifying-z-os-gpg-as-an-essential-complement-to-the-encryption-facility/
+  * Metal I/O: https://makingdeveloperslivesbetter.wordpress.com/2024/09/25/z-os-metal-i-o/
+* APAC Guild Call: https://github.com/orgs/zopencommunity/discussions/867
+* VIM I/O support:
+  * Another alpha release will be available next week
+* Better support for conflicting manpages: https://github.com/zopencommunity/meta/issues/865
+* Prioritization of meta issues: https://github.com/ZOSOpenTools/meta/issues, https://github.com/ZOSOpenTools/metaport/issues
+* Generating a changelog for each release
+
+
+# September 12
+
 * OMP update
 * Prioritization of meta issues: https://github.com/ZOSOpenTools/meta/issues, https://github.com/ZOSOpenTools/metaport/issues
 * New dataset I/O library-enabled editors
