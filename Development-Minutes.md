@@ -3,6 +3,8 @@
 * OMP update:
   * z/OS Open Tools changed to zopen community
   * Official announcement will be done at IBM TechXchange
+  * Double check zopen.community and if we can change it - 2 TSC members cannot access it
+  * Logo is a temporary placeholder, OMP will create an official one
 * Issue Templates and automatic severity labeling:
   * https://github.com/zopencommunity/meta/pull/861
 * GPG integration into zopen (Haritha - will demo in APAC call)
