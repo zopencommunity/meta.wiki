@@ -1,4 +1,4 @@
-# September 12
+# September 26
 
 * OMP update:
   * z/OS Open Tools changed to zopen community
