@@ -1,3 +1,10 @@
+# Oct 10
+
+* Attempt porting [dnf5](https://github.com/rpm-software-management/dnf5/)?
+  * Related - https://fedoraproject.org/wiki/Changes/SwitchToDnf5
+  * Related - https://www.youtube.com/watch?v=aI5ufxzClFs
+* Leverage [alternatives](https://packages.fedoraproject.org/pkgs/chkconfig/alternatives/) instead of our custom altbin arrangement?
+
 # September 26
 
 * OMP update:
