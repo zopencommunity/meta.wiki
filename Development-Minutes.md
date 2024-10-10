@@ -8,7 +8,9 @@
 * New meta release
   * Will include gpg integration for signing and verifying releases
   * Will include pre-req support
-  * Support for conflicing man pages
+  * Support for conflicting man pages
+* Improved installer (https://github.com/zopencommunity/meta/pull/742)
+  * Beta version available next week
 
 # September 26
 
