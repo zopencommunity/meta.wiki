@@ -4,6 +4,11 @@
   * Related - https://fedoraproject.org/wiki/Changes/SwitchToDnf5
   * Related - https://www.youtube.com/watch?v=aI5ufxzClFs
 * Leverage [alternatives](https://packages.fedoraproject.org/pkgs/chkconfig/alternatives/) instead of our custom altbin arrangement?
+* New logo - need to decide before TechXchange announcement in 1.5 weeks
+* New meta release
+  * Will include gpg integration for signing and verifying releases
+  * Will include pre-req support
+  * Support for conflicing man pages
 
 # September 26
 
