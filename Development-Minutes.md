@@ -1,3 +1,21 @@
+# Oct 24
+* Syntax to declare the encoding of a JCL, REXX, ASM, COB, go file
+  * Inspiration: https://peps.python.org/pep-0263/
+    ```py
+    #!/usr/bin/python
+    # vim: set fileencoding=<encoding name> :
+    ```
+  * This will aid in seamless codepage translation when working with datasets or files from vim.
+  * We can upstream zOS-specific bits with platform-check guards to vim upstream itself.  
+    This "sets in stone", in vim source, that for these zOS languages, look for encoding information here instead.  
+    Important because a JCL file/dataset might not like first line to be a comment.  
+    Then, we let vim transparently handle codepage. 
+  * In the JCL/REXX/etc. side, support can be introduced within zOS (if necessary), to create this new sub-type of comment line, as done in Python above  
+    **Ex:** For datasets where members don't have ccsid tags _(everything today, until {lib,asm}dio become ubiquitous)_, they're all assumed to be IBM-1047. However, there are sites that need to use other codepages for currency symbols, etc.  
+ Having the encoding declaration line allows at least vim to make sense of it, and chips away at the need to set encoding setting in the terminal emulator.  
+I don't think [tnz](https://github.com/IBM/tnz) for example supports codepages.
+
+
 # Oct 10
 
 * Attempt porting [dnf5](https://github.com/rpm-software-management/dnf5/)?
