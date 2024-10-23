@@ -1,3 +1,7 @@
+# Oct 24
+
+* Around the table - talk us through your dev setup..?
+
 # Oct 10
 
 * Attempt porting [dnf5](https://github.com/rpm-software-management/dnf5/)?
