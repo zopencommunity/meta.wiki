@@ -1,6 +1,7 @@
 # Oct 24
 
 * Around the table - talk us through your dev setup..?
+* General info - https://systemd.io/THE_CASE_FOR_THE_USR_MERGE/
 
 # Oct 10
 
