@@ -7,9 +7,9 @@
   * Ref 1 - https://systemd.io/PORTING_TO_NEW_ARCHITECTURES/
   * Ref 2 - https://systemd.io/DISTRO_PORTING/
   * RedHat is now a part of IBM, so from a talent and flow of development standpoint, this is achievable
-* Now that zopen is in OMP, let's talk about setting up secure access 
-  * Use [HashiCorp Boundary](https://www.hashicorp.com/products/boundary) ?
-  * HashiCorp is now a part of IBM. Could use HashiCorp Cloud Platform for a managed service offering
+* Now that zopen is in OMP, for secure access, 2 (of many possible) options:
+  * [HashiCorp Boundary](https://www.hashicorp.com/products/boundary)
+  * [smallstep](https://smallstep.com/)
 
 # Oct 10
 
