@@ -2,6 +2,7 @@
 
 * Around the table - talk us through your dev setup..?
 * General info - https://systemd.io/THE_CASE_FOR_THE_USR_MERGE/
+* Port libraries like [simdutf8](https://github.com/simdutf/simdutf) to speed up dealing with codepages
 
 # Oct 10
 
