@@ -3,9 +3,13 @@
 * Round the table - talk us through your dev setup..
 * info on `/usr` merge - https://systemd.io/THE_CASE_FOR_THE_USR_MERGE/
 * Port libraries like [simdutf8](https://github.com/simdutf/simdutf) to speed up dealing with codepages
-* Port systemd
+* Port systemd ?
   * Ref 1 - https://systemd.io/PORTING_TO_NEW_ARCHITECTURES/
   * Ref 2 - https://systemd.io/DISTRO_PORTING/
+  * RedHat is now a part of IBM, so from a talent and flow of development standpoint, this is achievable
+* Now that zopen is in OMP, let's talk about setting up secure access 
+  * Use [HashiCorp Boundary](https://www.hashicorp.com/products/boundary) ?
+  * HashiCorp is now a part of IBM. Could use HashiCorp Cloud Platform for a managed service offering
 
 # Oct 10
 
