@@ -1,12 +1,13 @@
-# Oct 24
+# Nov 07 ?
 
-* Around the table - talk us through your dev setup..?
-* General info - https://systemd.io/THE_CASE_FOR_THE_USR_MERGE/
+* Round the table - talk us through your dev setup..
+* info on `/usr` merge - https://systemd.io/THE_CASE_FOR_THE_USR_MERGE/
 * Port libraries like [simdutf8](https://github.com/simdutf/simdutf) to speed up dealing with codepages
+* Port [systemd](https://systemd.io/DISTRO_PORTING/)
 
 # Oct 10
 
-* Attempt porting [dnf5](https://github.com/rpm-software-management/dnf5/)?
+* Attempt porting [dnf5](https://github.com/rpm-software-management/dnf5/)
   * Related - https://fedoraproject.org/wiki/Changes/SwitchToDnf5
   * Related - https://www.youtube.com/watch?v=aI5ufxzClFs
 * Leverage [alternatives](https://packages.fedoraproject.org/pkgs/chkconfig/alternatives/) instead of our custom altbin arrangement?
