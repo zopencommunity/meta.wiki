@@ -1,5 +1,5 @@
 # Why did MacOS develop its own package manager?
-* Keg only installation vs system installation (so that it doesn't system tools)
+* Keg only installation vs system installation (so that it doesn't overlay system tools)
 * Brew wanted to use ruby because it was already part of MacOS
 * They wanted contributions from the community - It uses github for everything, including formulae
 
