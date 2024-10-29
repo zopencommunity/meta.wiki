@@ -3,7 +3,7 @@
 * Brew wanted to use ruby because it was already part of MacOS
 * They wanted contributions from the community - It uses github for everything, including formulae
 
-# Pros and Cons of z/OS having its own package mangare
+# Pros and Cons of z/OS having its own package manager
 
 # DFNF5
 * built around rpm
