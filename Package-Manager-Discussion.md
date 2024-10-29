@@ -6,7 +6,7 @@
 # Pros and Cons of z/OS having its own package manager
 
 # DFNF5
-* built around rpm
+* built around [rpm](https://rpm.org/)
 * require root privs, affect system libraries - could affect pre-installed software
 
 **Links for reference:**  
