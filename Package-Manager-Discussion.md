@@ -6,7 +6,13 @@
 # Pros and Cons of z/OS having its own package manager
 
 # DNF5
-* **EDIT:** [dnf5 has landed in Fedora 41](https://fedoramagazine.org/announcing-fedora-linux-41/)
+* **Updates:**   
+[dnf5 has landed in Fedora 41](https://fedoramagazine.org/announcing-fedora-linux-41/)  
+Lots of interesting & relevant info here - [Changes in Fedora 41 For System Administrators](https://docs.fedoraproject.org/en-US/fedora/latest/release-notes/sysadmin/)   
+Specifically:  
+rpm 4.20 - declarative build system, public plugin API, per-build directory  
+[Reproducible package builds](https://docs.fedoraproject.org/en-US/fedora/latest/release-notes/sysadmin/#reproducible-builds)  
+
 * built around [rpm](https://rpm.org/)
 * (traditionally) required root privs and affects system libraries - could affect pre-installed software
 
