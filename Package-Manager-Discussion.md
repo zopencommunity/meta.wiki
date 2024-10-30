@@ -19,7 +19,12 @@ rpm 4.20 - declarative build system, public plugin API, per-build directory
 **Links for reference:**  
 Owners are RedHat employees - [https://fedoraproject.org/wiki/Changes/SwitchToDnf5#Owner](https://fedoraproject.org/wiki/Changes/SwitchToDnf5#Owner)  
 Announcement & discussion thread - [https://fedoraproject.org/wiki/Changes/SwitchToDnf5#Current_status](https://fedoraproject.org/wiki/Changes/SwitchToDnf5#Current_status)  
-readthedocs - [https://dnf5.readthedocs.io/en/latest/index.html](https://dnf5.readthedocs.io/en/latest/index.html)
+readthedocs - [https://dnf5.readthedocs.io/en/latest/index.html](https://dnf5.readthedocs.io/en/latest/index.html)  
+
+**Conference talks:** (worth watching)   
+[DNF5 - Next Generation of Software Management - DevConf.CZ 2023](https://www.youtube.com/watch?v=zCy-fZSKe-U)  
+[openSUSE Conference 2023 - The Geeko View on DNF 5](https://www.youtube.com/watch?v=sqRzYyyBZ8M)
+
 
 **First step may be to port rpm** - [https://github.com/rpm-software-management/rpm](https://github.com/rpm-software-management/rpm)  
 rpm​ probably needed to allow offline installs from .rpm​ files  
