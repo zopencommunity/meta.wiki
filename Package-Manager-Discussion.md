@@ -20,7 +20,14 @@ rpm​ probably needed to allow offline installs from .rpm​ files
 dnf5 is higher level - [https://github.com/rpm-software-management/dnf5](https://urldefense.proofpoint.com/v2/url?u=https-3A__github.com_rpm-2Dsoftware-2Dmanagement_dnf5&d=DwMGaQ&c=BSDicqBQBDjDI9RkVyTcHQ&r=Pe7QZxTbgnRtHaB-2ajgMSXoQkwQo7m-SdeisqlNbq4&m=ywzuy1KHE7c6ypMckS6py8YkehU_5jAC4falP9g7QlQACjOZemh6ZDsnjaDeZDSc&s=_Tcnz6h8-KwHmv3cr_hQGBLBQmDPuguyuINBMDgbnoQ&e=)
 
 **On root/elevation:**  
-Because we're porting, we can very well switch out the parts of code that's checking if the command is being invoked as uid 0, making it check for some other pre-determined uid/gid instead. That is, at the zOS level, we can decide that uid:gid 9991:9999 is a special combo, and is to be used on the RACF user/group which we want to consider `sudo`. Then, with a combo of sudoers and RACF groups, and general RACF profiles/classes, we should be able to figure something out... like some route to elevated access.
+Because we're porting, we can swap the code that checks if the command is being run as uid 0, to make it check for some other pre-determined uid/gid instead.  
+At the zOS level, we can decide that uid:gid 9991:9999 is a special combo, and is to be used on the RACF user/group which we want to consider `sudo`.  
+Then, with a combo of sudoers and RACF groups, and general RACF profiles/classes, we should be able to figure something out... like some route to elevated access.
+
+Because we have overlayfs now, another option is to write into overlays instead.
+We can't do exactly what's described below, but can use it for inspiration - 
+https://docs.fedoraproject.org/en-US/bootc/dnf/#_using_dnf_at_runtime  
+https://www.freedesktop.org/software/systemd/man/latest/systemd-sysext.html
 
 **On datasets:**  
 Feeling confident that the combo of [libdio](https://github.com/zopencommunity/libdio)/[asmdio](https://github.com/MikeFultonDev/asmdio) is sufficient to allow rpm/dnf5 to write/install into datasets.  
