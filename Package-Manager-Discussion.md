@@ -25,7 +25,7 @@ At the zOS level, we can decide that uid:gid 9991:9999 is a special combo, and i
 Then, with a combo of sudoers and RACF groups, and general RACF profiles/classes, we should be able to figure something out... like some route to elevated access.
 
 Because we have overlayfs now, another option is to write into overlays instead.  
-We can't do exactly what's described below, but can use it for inspiration - 
+We can't do exactly what's described below, but can use it for inspiration -   
 https://docs.fedoraproject.org/en-US/bootc/dnf/#_using_dnf_at_runtime  
 https://www.freedesktop.org/software/systemd/man/latest/systemd-sysext.html
 
