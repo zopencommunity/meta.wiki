@@ -7,7 +7,7 @@
 
 # DNF5
 * built around [rpm](https://rpm.org/)
-* require root privs, affect system libraries - could affect pre-installed software
+* (traditionally) required root privs and affects system libraries - could affect pre-installed software
 
 **Links for reference:**  
 Owners are RedHat employees - [https://fedoraproject.org/wiki/Changes/SwitchToDnf5#Owner](https://urldefense.proofpoint.com/v2/url?u=https-3A__fedoraproject.org_wiki_Changes_SwitchToDnf5-23Owner&d=DwQGaQ&c=BSDicqBQBDjDI9RkVyTcHQ&r=Pe7QZxTbgnRtHaB-2ajgMSXoQkwQo7m-SdeisqlNbq4&m=ywzuy1KHE7c6ypMckS6py8YkehU_5jAC4falP9g7QlQACjOZemh6ZDsnjaDeZDSc&s=Kg2bgWPcGZF7vJ32jmyt4oyNFjmd7MRDL8i0xov17s4&e=)  
