@@ -10,6 +10,8 @@
 * Now that zopen is in OMP, for secure access, 2 (of many possible) options:
   * [HashiCorp Boundary](https://www.hashicorp.com/products/boundary)
   * [smallstep](https://smallstep.com/)
+
+* Improving the process for contributing new tools
 * OMP Mentorship program
 * Updates:
   * GPG Integration: GPG is now integrated into the zopen package manager. All future builds will be signed and verified by zopen.
