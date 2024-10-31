@@ -10,6 +10,11 @@
 * Now that zopen is in OMP, for secure access, 2 (of many possible) options:
   * [HashiCorp Boundary](https://www.hashicorp.com/products/boundary)
   * [smallstep](https://smallstep.com/)
+* OMP Mentorship program
+* Updates:
+  * GPG Integration: GPG is now integrated into the zopen package manager. All future builds will be signed and verified by zopen.
+  * Pre-requisite Support: We've added support for managing package pre-requisites. This allows packages to target a specific OS level or feature (e.g., the /proc filesystem).
+  * Man Page Conflict Resolution: We've introduced support for resolving conflicts with z/OS man pages. If you source your zopen-config with --override-zos-tools, zopen will prioritize its own man pages. If you omit or specify --nooverride-zos-tools, zopen will default to the z/OS tool man pages. zopen manpages that conflict will also be available in the prefixed form as described [here](https://zopen.community/#/Guides/ThePackageManager?id=prefixing-for-zopen-community).
 
 # Oct 10
 
