@@ -10,6 +10,7 @@
 * Now that zopen is in OMP, for secure access, 2 (of many possible) options:
   * [HashiCorp Boundary](https://www.hashicorp.com/products/boundary)
   * [smallstep](https://smallstep.com/)
+  * Igor to ask John Mertic what solutions they have, can they provide one of above
 
 * Website updates
 * Improving the process for contributing new tools
