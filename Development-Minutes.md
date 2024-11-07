@@ -11,7 +11,10 @@
   * [HashiCorp Boundary](https://www.hashicorp.com/products/boundary)
   * [smallstep](https://smallstep.com/)
 
+* Website updates
 * Improving the process for contributing new tools
+  * Similar to formulae in brew: https://github.com/Homebrew/homebrew-core
+  * New tools/libraries can be submitted as PRs
 * OMP Mentorship program
 * Updates:
   * GPG Integration: GPG is now integrated into the zopen package manager. All future builds will be signed and verified by zopen.
