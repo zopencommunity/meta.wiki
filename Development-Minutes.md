@@ -15,11 +15,13 @@
 * Improving the process for contributing new tools
   * Similar to formulae in brew: https://github.com/Homebrew/homebrew-core
   * New tools/libraries can be submitted as PRs
+  * rpm fusion - if we migrate to rpm. - https://rpmfusion.org/
 * OMP Mentorship program
 * Updates:
   * GPG Integration: GPG is now integrated into the zopen package manager. All future builds will be signed and verified by zopen.
   * Pre-requisite Support: We've added support for managing package pre-requisites. This allows packages to target a specific OS level or feature (e.g., the /proc filesystem).
   * Man Page Conflict Resolution: We've introduced support for resolving conflicts with z/OS man pages. If you source your zopen-config with --override-zos-tools, zopen will prioritize its own man pages. If you omit or specify --nooverride-zos-tools, zopen will default to the z/OS tool man pages. zopen manpages that conflict will also be available in the prefixed form as described [here](https://zopen.community/#/Guides/ThePackageManager?id=prefixing-for-zopen-community).
+* meta package versioning - add changelog - can leverage Go, Rust packages.
 
 # Oct 10
 
