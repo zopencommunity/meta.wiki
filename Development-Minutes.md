@@ -2,6 +2,11 @@
 
 * Round the table - talk us through your dev setup..
 
+* Vim with Dataset I/O support
+ * ENQ - do you want it to lock during entire editing session, or until your write it. 
+ * ISPF statistics - userid, and timestamp of change. What should we do with version/creation/lines changed, do we need all or a subset of ispf stats? 
+ * More we do, the more effort involved
+
 # Nov 07
 
 * info on `/usr` merge - https://systemd.io/THE_CASE_FOR_THE_USR_MERGE/
