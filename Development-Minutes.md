@@ -1,6 +1,9 @@
-# Nov 07 ?
+# Nov 21
 
 * Round the table - talk us through your dev setup..
+
+# Nov 07
+
 * info on `/usr` merge - https://systemd.io/THE_CASE_FOR_THE_USR_MERGE/
 * Port libraries like [simdutf8](https://github.com/simdutf/simdutf) to speed up dealing with codepages
 * Port systemd ?
