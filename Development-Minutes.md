@@ -5,16 +5,18 @@
 * LFX insights: https://insights.lfx.linuxfoundation.org/foundation/open-mainframe-project/overview/github?project=zopen&repository=&routedFrom=Github
 * Vim with Dataset I/O support discussion
   * ENQ - do you want it to lock during entire editing session, or until your first write?
-  * ISPF statistics - Currently looking at userid and timestamp of change. What should we do with version/creation lines/ettc changed, do we need all or a subset of ISPF stats? 
+  * ISPF statistics - Currently looking at userid and timestamp of change. What should we do with version/creation lines/etc changed, do we need all or a subset of ISPF stats? (can help with audit) - Gary: match ISPF behaviour for ENQ and ISPF stats
   * More we do, the more effort involved
 * New port contribution process
   * https://github.com/zopencommunity/meta/pull/921
+  * run zopen generate automatically
 * New domains for website + a valid certificate
  * https://cicd.zopen.community - also now viewable to non-IBMers
  * https://usage.zopen.community - for analytics
  * Check using domain use for ssh login
 * zEDC / HW encryption exploitation in compression tools (zip/gzip)
 * OpenSSL use cases on z/OS (do you use keytool?)
+* coreutils sort - can we exploit HW acceleration
 
 # Nov 07
 
