@@ -1,6 +1,7 @@
 # Nov 21
 
 * Round the table - talk us through your dev setup..
+* Tool priorities: https://github.com/zopencommunity/meta/wiki/Tool-Priorities
 * Vim with Dataset I/O support discussion
   * ENQ - do you want it to lock during entire editing session, or until your first write?
   * ISPF statistics - Currently looking at userid and timestamp of change. What should we do with version/creation lines/ettc changed, do we need all or a subset of ISPF stats? 
