@@ -11,6 +11,7 @@
  * https://cicd.zopen.community - also now viewable to non-IBMers
  * https://usage.zopen.community - for analytics
 * zEDC / HW encryption exploitation in compression tools (zip/gzip)
+* OpenSSL use cases on z/OS (do you use keytool?)
 
 # Nov 07
 
