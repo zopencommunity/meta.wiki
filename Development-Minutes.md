@@ -1,11 +1,16 @@
 # Nov 21
 
 * Round the table - talk us through your dev setup..
-
-* Vim with Dataset I/O support
- * ENQ - do you want it to lock during entire editing session, or until your write it. 
- * ISPF statistics - userid, and timestamp of change. What should we do with version/creation/lines changed, do we need all or a subset of ispf stats? 
- * More we do, the more effort involved
+* Vim with Dataset I/O support discussion
+  * ENQ - do you want it to lock during entire editing session, or until your first write?
+  * ISPF statistics - Currently looking at userid and timestamp of change. What should we do with version/creation lines/ettc changed, do we need all or a subset of ISPF stats? 
+  * More we do, the more effort involved
+* New port contribution process
+  * https://github.com/zopencommunity/meta/pull/921
+* New domains for website + a valid certificate
+ * https://cicd.zopen.community - also now viewable to non-IBMers
+ * https://usage.zopen.community - for analytics
+* zEDC / HW encryption exploitation in compression tools (zip/gzip)
 
 # Nov 07
 
