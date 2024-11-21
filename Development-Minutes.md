@@ -12,6 +12,7 @@
 * New domains for website + a valid certificate
  * https://cicd.zopen.community - also now viewable to non-IBMers
  * https://usage.zopen.community - for analytics
+ * Check using domain use for ssh login
 * zEDC / HW encryption exploitation in compression tools (zip/gzip)
 * OpenSSL use cases on z/OS (do you use keytool?)
 
