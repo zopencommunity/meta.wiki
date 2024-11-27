@@ -1,6 +1,6 @@
 # Dec 5
-* Create RPM packages from tar. Our easiest option to getting RPMs out the door
-  https://github.com/google/rpmpack
+* [Create RPM packages from tar](https://github.com/google/rpmpack).  
+  Our easiest option to getting RPMs out the door.
 * Round the table - talk us through your dev setup..
 
 # Nov 21
