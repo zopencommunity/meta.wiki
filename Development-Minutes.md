@@ -1,6 +1,10 @@
+# Dec 5
+* Create RPM packages from tar. Our easiest option to getting RPMs out the door
+  https://github.com/google/rpmpack
+* Round the table - talk us through your dev setup..
+
 # Nov 21
 
-* Round the table - talk us through your dev setup..
 * Tool priorities: https://github.com/zopencommunity/meta/wiki/Tool-Priorities
 * LFX insights: https://insights.lfx.linuxfoundation.org/foundation/open-mainframe-project/overview/github?project=zopen&repository=&routedFrom=Github
 * Vim with Dataset I/O support discussion
