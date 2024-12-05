@@ -4,7 +4,7 @@
 * [Using artifact attestations to establish provenance for builds](https://docs.github.com/en/actions/security-for-github-actions/using-artifact-attestations/using-artifact-attestations-to-establish-provenance-for-builds)
 * Tracker for new tools: https://github.com/zopencommunity/meta/issues/922
 * Dataset I/O support for Vim, Emacs, Nano:
-  * How important is sequential dataset support? Gary - leverages sequential datasets  
+  * How important is sequential dataset support? Gary - leverages sequential datasets (no stats, ENQ)
 * zEDC (zEnterprise Data Compression) integration into tools that leverage zlib (gzip, zip, git, and more)
   * https://github.com/zopencommunity/check_zedcport
 * Round the table - talk us through your dev setup..
