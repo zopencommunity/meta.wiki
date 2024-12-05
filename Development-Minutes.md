@@ -2,6 +2,10 @@
 * [Create RPM packages from tar](https://github.com/google/rpmpack).  
   Need to fork this work on pax files?
 * [Using artifact attestations to establish provenance for builds](https://docs.github.com/en/actions/security-for-github-actions/using-artifact-attestations/using-artifact-attestations-to-establish-provenance-for-builds)
+* Tracker for new tools: https://github.com/zopencommunity/meta/issues/922
+* Dataset I/O support for Vim, Emacs, Nano:
+  * How important is sequential dataset support?
+* zEDC
 * Round the table - talk us through your dev setup..
 
 # Nov 21
