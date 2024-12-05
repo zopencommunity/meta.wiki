@@ -5,7 +5,7 @@
 * Tracker for new tools: https://github.com/zopencommunity/meta/issues/922
 * Dataset I/O support for Vim, Emacs, Nano:
   * How important is sequential dataset support?
-* zEDC integration into tools that leverage zlib
+* zEDC (zEnterprise Data Compression) integration into tools that leverage zlib
 * Round the table - talk us through your dev setup..
 
 # Nov 21
