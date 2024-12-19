@@ -1,3 +1,11 @@
+# Dec 19
+* December 2024 update - https://github.com/orgs/zopencommunity/discussions/931
+* Establishing the differences between coreutils and z/OS /bin tools: https://github.com/zopencommunity/coreutilsport/issues/87
+* zEDC progress
+* Dataset I/O
+* Upcoming university program
+* AI Integration
+
 # Dec 5
 * [Create RPM packages from tar](https://github.com/google/rpmpack).  
   Need to fork this work on pax files?
