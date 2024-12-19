@@ -1,6 +1,7 @@
 # Dec 19
 * December 2024 update - https://github.com/orgs/zopencommunity/discussions/931
 * Establishing the differences between coreutils and z/OS /bin tools: https://github.com/zopencommunity/coreutilsport/issues/87
+* Tool Priority: https://github.com/zopencommunity/meta/issues/922
 * Services provided by the LF partner program (https://www.linuxfoundation.org/projects/partnerships) 
   * [honeycomb](https://www.honeycomb.io/) - for observability to the CI servers and services
   * [fossa](https://fossa.com/) - for security things
