@@ -1,10 +1,14 @@
 # Dec 19
 * December 2024 update - https://github.com/orgs/zopencommunity/discussions/931
 * Establishing the differences between coreutils and z/OS /bin tools: https://github.com/zopencommunity/coreutilsport/issues/87
+* Services provided by the LF partner program (https://www.linuxfoundation.org/projects/partnerships) 
+  * [honeycomb](https://www.honeycomb.io/) - for observability to the CI servers and services
+  * [fossa](https://fossa.com/) - for security things
+  * [scarf](https://about.scarf.sh/) - for telemetry
 * zEDC progress
 * Dataset I/O
 * Upcoming university program
-* AI Integration
+  * AI Porting assistant
 
 # Dec 5
 * [Create RPM packages from tar](https://github.com/google/rpmpack).  
