@@ -1,3 +1,6 @@
+# Jan 2
+* Changelog update
+
 # Dec 19
 * December 2024 update - https://github.com/orgs/zopencommunity/discussions/931
 * Establishing the differences between coreutils and z/OS /bin tools: https://github.com/zopencommunity/coreutilsport/issues/87
