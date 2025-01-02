@@ -18,7 +18,7 @@
     * Improved handling of conflicting tools
     * Beta Dataset I/O support in editors (Vim, Emacs).
     * zopen audit tool.
-    * Improved installer.
+    * Improved checks (space, etc)
 ## 2024 - Retrospective
   * Difficulty attracting and maintaining new contributors
   * Maintaining consistent quality in the zopen package manager
