@@ -5,7 +5,7 @@
 
 ## 2024 - Year in review
   * Reached 200+ projects:
-     * Keys new tools include: tmux, c3270, and more
+     * Keys new tools include: tmux, emacs, cppcheck and more
   * Officially joined the Open Mainframe Project
   * New contributors:
      * New university programs (Georgia Tech) - Kepler/Dian
