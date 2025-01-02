@@ -34,7 +34,7 @@
     * Improving adoption:
        * Enabling support for airgapped environments with registry mirroring and local pax installs
     * Quality: additional unit and end to end testing for zopen
-    * Adding support for an rpm package manager
+    * Adding support for an rpm package format
     * Inconsistent error handling:
        * Implementing consistent error handling
   * Engagement: 
