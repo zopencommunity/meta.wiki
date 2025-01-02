@@ -51,6 +51,8 @@
     * Focus on critical/high priority tools: https://github.com/zopencommunity/meta/issues/922
     * Focus on quality vs quantity and adding the missing subset of z/OS extensions
     * Exploiting IBM Z HW for better performance (zedc, and more)
+  * Security:
+    * Achieving OpenSSF badge certification - adding static scanning
 
 ----------
 # 2024 minutes
