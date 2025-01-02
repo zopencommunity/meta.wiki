@@ -1,6 +1,54 @@
-# Jan 2
+# Jan 2, 2025
+* Happy new year! 🎉
 * Changelog update
+## 2024 - Year in review
+  * Reached 200+ projects:
+     * Keys new tools include: tmux, c3270, and more
+  * Officially joined the Open Mainframe Project
+  * New contributors:
+     * New university programs (Georgia Tech) - Kepler/Dian
+     * 21CS (Aiden)
+     * Additional contributors from IBM (through JumpStart program)
+  * Adoption: Grew from 3k to 5k installs per month
+  * New functionality in zopen:
+    * GPG integration for package signing and verification.
+    * Pre-requisite support for packages.
+    * Improved handling of conflicting tools
+    * Beta Dataset I/O support in editors (Vim, Emacs).
+    * zopen audit tool.
+    * Improved installer.
+## 2024 - Lessons learned
+  * Difficulty attracting and maintaining new contributors
+  * Maintaining consistent quality in the zopen package manager
+    * Bugs found by the community, inconsistent error handling
+  * Drop-off in zopen community engagement in 2H 2025
+    * Fewer zopen guild calls, and overall engagement (discussions, discord)
+  * Lack of clear documentation
+    * zopen usage and configuration, difference in behaviour between native tools and zopen community tools
+## 2025 - Goals
+  * zopen:
+    * Improving adoption:
+       * Enabling support for airgapped environments with registry mirroring and local pax installs
+    * Quality: additional unit and end to end testing for zopen
+    * Adding support for an rpm package manager
+    * Inconsistent error handling:
+       * Implementing consistent error handling
+  * Engagement: 
+    * Increase the frequency and variety of community events (Guild meetings, OMP events)
+    * Upload/improve documentation for new contributors
+    * Consider incentives for new contributors
+    * Public facing HW access for new contributors
+    * Engaging with additional universities and OMP Internship program
+  * Upstreaming
+    * Monitor and track upstreaming success
+    * CICD upstreaming
+  * Leveraging AI
+    * Can we use AI to improve zopen? or create tests?
+    * Can we train an AI to assist in porting open source to z/OS?
 
+
+# 2024
+----------
 # Dec 19
 * December 2024 update - https://github.com/orgs/zopencommunity/discussions/931
 * Establishing the differences between coreutils and z/OS /bin tools: https://github.com/zopencommunity/coreutilsport/issues/87
