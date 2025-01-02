@@ -1,6 +1,8 @@
 # Jan 2, 2025
 * Happy new year! 🎉
 * Changelog update
+* 2025 discussion
+
 ## 2024 - Year in review
   * Reached 200+ projects:
      * Keys new tools include: tmux, c3270, and more
