@@ -11,6 +11,7 @@
      * New university programs (Georgia Tech) - Kepler/Dian
      * 21CS (Aiden)
      * Additional contributors from IBM (through JumpStart program)
+     * Simplified contribution process (via issue)
   * Adoption: Grew from 3k to 5k installs per month
   * New functionality in zopen:
     * GPG integration for package signing and verification.
