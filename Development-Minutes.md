@@ -8,8 +8,8 @@
      * Keys new tools include: tmux, emacs, cppcheck and more
   * Officially joined the Open Mainframe Project
   * New contributors:
-     * New university programs (Georgia Tech) - Kepler/Dian
-     * 21CS (Aiden)
+     * New university programs (Georgia Tech) - Kepler/Dian (zopen audit)
+     * 21CS (Aiden - meson, conan)
      * Additional contributors from IBM (through JumpStart program)
      * Simplified contribution process (via issue)
   * Adoption: Grew from 3k to 5k installs per month
@@ -29,6 +29,7 @@
   * Lack of clear documentation
     * zopen usage and configuration
   * Difference in behaviour between native tools and zopen community tools
+  * Lack of z/OS access for new contributors
 ## 2025 - Goals
   * zopen:
     * Improving adoption:
