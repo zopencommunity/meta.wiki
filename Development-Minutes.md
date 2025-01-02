@@ -27,7 +27,8 @@
   * Drop-off in zopen community engagement in 2H 2025
     * Fewer zopen guild calls, and overall engagement (discussions, discord)
   * Lack of clear documentation
-    * zopen usage and configuration, difference in behaviour between native tools and zopen community tools
+    * zopen usage and configuration
+  * Difference in behaviour between native tools and zopen community tools
 ## 2025 - Goals
   * zopen:
     * Improving adoption:
