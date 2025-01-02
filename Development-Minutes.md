@@ -56,7 +56,7 @@
     * Exploiting IBM Z HW for better performance (zedc, and more)
   * Security:
     * Achieving OpenSSF badge certification - adding static scanning
-## 2024 - Goals
+
 
 ----------
 # 2024 minutes
