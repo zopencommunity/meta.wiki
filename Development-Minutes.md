@@ -30,7 +30,7 @@
     * zopen usage and configuration
   * Difference in behaviour between native tools and zopen community tools
   * Lack of z/OS access for new contributors
-  * Migration from xlclang to clang
+  * Migration from xlclang to clang - document transition 
 ## 2025 - Goals
   * zopen:
     * Improving adoption:
