@@ -19,7 +19,7 @@
     * Beta Dataset I/O support in editors (Vim, Emacs).
     * zopen audit tool.
     * Improved installer.
-## 2024 - Lessons learned
+## 2024 - Retrospective
   * Difficulty attracting and maintaining new contributors
   * Maintaining consistent quality in the zopen package manager
     * Bugs found by the community, inconsistent error handling
