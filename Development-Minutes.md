@@ -46,8 +46,8 @@
     * Can we use AI to improve zopen? or create tests?
     * Can we train an AI to assist in porting open source to z/OS?
 
-
-# 2024
+----------
+# 2024 minutes
 ----------
 # Dec 19
 * December 2024 update - https://github.com/orgs/zopencommunity/discussions/931
