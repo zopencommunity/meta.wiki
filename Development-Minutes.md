@@ -47,6 +47,10 @@
   * Leveraging AI
     * Can we use AI to improve zopen? or create tests?
     * Can we train an AI to assist in porting open source to z/OS?
+  * Tools
+    * Focus on critical/high priority tools: https://github.com/zopencommunity/meta/issues/922
+    * Focus on quality vs quantity and adding the missing subset of z/OS extensions
+    * Exploiting IBM Z HW for better performance (zedc, and more)
 
 ----------
 # 2024 minutes
