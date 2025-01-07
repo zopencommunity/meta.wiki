@@ -1,3 +1,6 @@
+# Jan 16, 2025
+* Libdio discussion
+
 # Jan 2, 2025
 * Happy new year! 🎉
 * Changelog update
