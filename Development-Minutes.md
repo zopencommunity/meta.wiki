@@ -1,5 +1,6 @@
 # Jan 16, 2025
 * Libdio discussion
+* `zopen diagnostics` (To do things like space check and create copy-pasteable text into a new GH issue
 
 # Jan 2, 2025
 * Happy new year! 🎉
