@@ -1,5 +1,6 @@
 # Jan 16, 2025
 * Libdio discussion
+* Improved installer update from Russell
 * `zopen diagnostics` (To do things like space check and create copy-pasteable text into a new GH issue
 
 # Jan 2, 2025
