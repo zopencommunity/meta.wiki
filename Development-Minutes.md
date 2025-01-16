@@ -17,13 +17,13 @@ Mentorship programs:
 
 zopen discussion:
 * `zopen info` - PR: https://github.com/zopencommunity/meta/pull/943
-* `zopen diagnostics` (To do things like space check and create copy-pasteable text into a new GH issue
+* `zopen diagnostics` (To do things like space check and create copy-pasteable text into a new GH issue)
+* Improved installer update from Russell - https://github.com/zopencommunity/meta/pull/742
 
 Next Guild Meeting:
 * Dates? Jan. 30, 9am. EST or early Feb?
-
 * Libdio discussion - https://github.com/zopencommunity/libdio
-* Improved installer update from Russell - https://github.com/zopencommunity/meta/pull/742
+
 
 
 
