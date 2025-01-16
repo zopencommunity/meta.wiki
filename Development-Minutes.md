@@ -1,13 +1,13 @@
 # Jan 16, 2025
 * Using clang as the default build compiler: https://github.com/zopencommunity/meta/pull/943
 * Notable tool updates:
- * Git - updated to 2.48.1 and fixed issue https://github.com/zopencommunity/gitport/issues/140
- * GPG updated:
-   * several warning messages have been corrected
-   * zopen has been updated to suppress verbose messages by default
- * zip enabled with zedc support (awaiting official build)
- * zip fixed to respect symlinks
- * gzip zedc integration is next
+  * Git - updated to 2.48.1 and fixed issue https://github.com/zopencommunity/gitport/issues/140
+  * GPG updated:
+     * several warning messages have been corrected
+     * zopen has been updated to suppress verbose messages by default
+  * zip enabled with zedc support (awaiting official build)
+  * zip fixed to respect symlinks
+  * gzip zedc integration is next
 
 Mentorship programs:
   * India (RVCE 3 students - Developing a data taxonomy for porting - underway, currently in education phase, understanding how builds work)
