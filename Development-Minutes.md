@@ -1,7 +1,13 @@
 # Jan 16, 2025
+* Using clang as the default build compiler
 * Libdio discussion
 * Improved installer update from Russell
 * `zopen diagnostics` (To do things like space check and create copy-pasteable text into a new GH issue
+* Relevant tool updates:
+ * Git - updated to 2.48.1 and fixed issue 
+ * GPG updates
+ * zlib (zedc)
+
 
 # Jan 2, 2025
 * Happy new year! 🎉
