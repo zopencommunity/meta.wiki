@@ -5,7 +5,7 @@
   * GPG updated:
      * several warning messages have been corrected
      * zopen has been updated to suppress verbose messages by default
-  * zip enabled with zedc support (awaiting official build)
+  * zip/unzip enabled with zedc support (awaiting official build)
   * zip fixed to respect symlinks
   * gzip zedc integration is next
 
