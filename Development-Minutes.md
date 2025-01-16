@@ -1,12 +1,28 @@
 # Jan 16, 2025
-* Using clang as the default build compiler
-* Libdio discussion
-* Improved installer update from Russell
+* Using clang as the default build compiler: https://github.com/zopencommunity/meta/pull/943
+* Notable tool updates:
+ * Git - updated to 2.48.1 and fixed issue https://github.com/zopencommunity/gitport/issues/140
+ * GPG updated:
+   * several warning messages have been corrected
+   * zopen has been updated to suppress verbose messages by default
+ * zip enabled with zedc support (awaiting official build)
+ * zip fixed to respect symlinks
+ * gzip zedc integration is next
+
+Mentorship programs:
+  * India (RVCE 3 students - Developing a data taxonomy for porting - underway, currently in education phase, understanding how builds work)
+  * RCOS (Starting next week)
+  * India (Starting in February - PES University - Porting an AI inferencing engine to z/OS)
+  * OMP Mentorship program - starting in Summer
+
+zopen discussion:
+* `zopen info` - PR: https://github.com/zopencommunity/meta/pull/943
 * `zopen diagnostics` (To do things like space check and create copy-pasteable text into a new GH issue
-* Relevant tool updates:
- * Git - updated to 2.48.1 and fixed issue 
- * GPG updates
- * zlib (zedc)
+
+
+* Libdio discussion - https://github.com/zopencommunity/libdio
+* Improved installer update from Russell - https://github.com/zopencommunity/meta/pull/742
+
 
 
 # Jan 2, 2025
