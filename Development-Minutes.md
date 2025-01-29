@@ -1,3 +1,6 @@
+# Jan 30, 2025
+* Signing our git commits
+
 # Jan 16, 2025
 * Using clang as the default build compiler: https://github.com/zopencommunity/meta/pull/943
 * Notable tool updates:
