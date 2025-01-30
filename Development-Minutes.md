@@ -1,5 +1,14 @@
 # Jan 30, 2025
+* Notable tool updates:
+  * Rsync updates - Resolved CVEs by updating to the latest version
+    * Resolved issues related to syncing to/from non-z/OS/z/OS
+  * GPG updates
+  * zip/unzip/gzip accelerated 
+* zopen
+  * metadata update proposal: Adding files, executables for auditing/scanning, whatprovides command?
+* Guild Meeting
 * Signing our git commits
+* Perl issues
 
 # Jan 16, 2025
 * Using clang as the default build compiler: https://github.com/zopencommunity/meta/pull/943
