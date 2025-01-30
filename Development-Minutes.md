@@ -1,6 +1,6 @@
 # Jan 30, 2025
 * Using github projects to track monthly goals: https://github.com/orgs/zopencommunity/projects/5/views/1
-* Guild Meeting tentatively scheduled for next week: https://zoom-lfx.platform.linuxfoundation.org/meeting/99458097423?password=4f83566d-90c3-4226-84c5-a3e11eb0de06
+* Guild Meeting tentatively scheduled for next week (Thursday, Feb 6, 9:30am EST): https://zoom-lfx.platform.linuxfoundation.org/meeting/96482329029?password=f78fa4df-2848-4f44-a6f8-c21eff24f9cd
 
 * zopen
   * metadata update proposal: Adding files, executables for auditing/scanning, whatprovides command?
