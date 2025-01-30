@@ -1,12 +1,38 @@
 # Jan 30, 2025
-* Github projects for tracking
+* Using github projects to track monthly goals: https://github.com/orgs/zopencommunity/projects/5/views/1
+* Guild Meeting tentatively scheduled for next week: https://zoom-lfx.platform.linuxfoundation.org/meeting/99458097423?password=4f83566d-90c3-4226-84c5-a3e11eb0de06
+
+* zopen
+  * metadata update proposal: Adding files, executables for auditing/scanning, whatprovides command?
+  * Maintain a list of all package files (and their respective sha256 hashes) in the metadata.json. Mayhelp tracking what to uninstall, resolving corrupted files, security auditing, and displaying what tools a package provides.
+```
+{
+  "files": [    {
+      "path": "/usr/local/zopen/curl/bin/curl",
+      "sha256": "a1b2c3d4e5f6...", 
+      "mode": "755"
+    },
+    {
+      "path": "/user/local/zopen/curl/lib/libcurl.so.4.8.0",
+      "sha256": "d4e5f6..."
+    },
+    // Directory
+    {
+      "path": "/opt/zopen/curl/include/curl"
+    },
+  ],
+  "executables": [
+    "bin/curl",
+    "bin/curl-config"
+  ]
+}
+```
 * Notable tool updates:
   * Rsync updates - Resolved CVEs by updating to the latest version
     * Resolved issues related to syncing to/from non-z/OS/z/OS
   * GPG updates
   * zip/unzip/gzip accelerated 
-* zopen
-  * metadata update proposal: Adding files, executables for auditing/scanning, whatprovides command?
+
 * Public Facing Hardware integrated to CI/CD
 * Guild Meeting
 * Signing our git commits
