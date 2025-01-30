@@ -6,6 +6,7 @@
   * zip/unzip/gzip accelerated 
 * zopen
   * metadata update proposal: Adding files, executables for auditing/scanning, whatprovides command?
+* Public Facing Hardware integrated to CI/CD
 * Guild Meeting
 * Signing our git commits
 * Perl issues
