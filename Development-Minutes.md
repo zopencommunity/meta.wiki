@@ -1,4 +1,5 @@
 # Jan 30, 2025
+* Github projects for tracking
 * Notable tool updates:
   * Rsync updates - Resolved CVEs by updating to the latest version
     * Resolved issues related to syncing to/from non-z/OS/z/OS
