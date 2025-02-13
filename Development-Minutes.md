@@ -12,6 +12,7 @@
 * New tools:
   * hexcurse
   * spdlog
+  * gradle - investigating issues with stdin (ebcdic codepage)
 
 # Jan 30, 2025
 * Using github projects to track monthly goals: https://github.com/orgs/zopencommunity/projects/5/views/1  
