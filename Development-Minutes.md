@@ -1,6 +1,7 @@
 # Feb 13, 2025
 * Retro update of release notes
 * Docs site - https://squidfunk.github.io/mkdocs-material/
+* Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
 
 # Jan 30, 2025
 * Using github projects to track monthly goals: https://github.com/orgs/zopencommunity/projects/5/views/1  
