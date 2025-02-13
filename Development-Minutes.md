@@ -1,12 +1,14 @@
+* **Project tracker:** https://github.com/orgs/zopencommunity/projects/5/views/1  
+
 # Feb 13, 2025
 * Retro update of release notes
 * Docs site - https://squidfunk.github.io/mkdocs-material/
 * Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
 * Currency status: https://zopen.community/#/updatestatus
-* Github tracker: https://github.com/orgs/zopencommunity/projects/5/views/1  
 * Guild Meeting: https://github.com/orgs/zopencommunity/discussions/956
 * Next Guild Meeting (APAC) (March 17, 5:30pm IST, 7:00am EST) topics:
 * OMP annual report: https://openmainframeproject.org/wp-content/uploads/sites/14/2025/02/omp_ar24_0202425a.pdf
+* Moving our target to 2.5 and ALS to z13
 * New tools:
   * hexcurse
   * spdlog
