@@ -13,7 +13,7 @@
   * RCVE:
     * Haritha to provide update
 * Retro update of release notes: changelog & release notes #967
-* Coreutils - updated to 9.6 and provides all tools (
+* Coreutils - updated to 9.6 and provides all tools (reverted due to issue with /bin/sh and `test` command)
 * Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
 * Moving our target to 2.5 and ALS to z13
 * Git performance analysis
