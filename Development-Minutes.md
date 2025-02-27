@@ -6,6 +6,7 @@
 * Updates
   * [Currency](https://zopen.community/#/updatestatus) updates
   * New page to track upstream status/patches:[upstream status](https://zopen.community/#/upstream)
+  * Fixes to GPG, Sudo
 * University updates:
   * RCOS:
     * One student is working on redisport
