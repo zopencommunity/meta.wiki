@@ -1,5 +1,17 @@
 * **Project tracker:** https://github.com/orgs/zopencommunity/projects/5/views/1  
 
+# Feb 27, 2025
+* Big news!
+  * Neovim is now functional!! `zopen install neovim`
+* Updates
+  * [Currency](https://zopen.community/#/updatestatus) updates
+  * New page to track upstream status/patches:[upstream status](https://zopen.community/#/upstream)
+* Retro update of release notes: changelog & release notes #967
+* Coreutils
+* Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
+* Moving our target to 2.5 and ALS to z13
+* Git performance analysis
+
 # Feb 13, 2025
 * Retro update of release notes
 * Docs site - https://squidfunk.github.io/mkdocs-material/
