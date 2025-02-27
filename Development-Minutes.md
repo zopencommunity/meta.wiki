@@ -7,17 +7,17 @@
   * [Currency](https://zopen.community/#/updatestatus) updates
   * New page to track upstream status/patches:[upstream status](https://zopen.community/#/upstream)
   * Fixes to GPG, Sudo
+  * Coreutils - updated to 9.6 and provides all tools (reverted due to issue with /bin/sh and `test` command)
 * University updates:
   * RCOS:
     * One student is working on redisport
     * Another student will be improving the `zopen info` command and showed interest in `zopen diagnostics`
   * RCVE:
     * Haritha to provide update
-* Retro update of release notes: changelog & release notes #967
-* Coreutils - updated to 9.6 and provides all tools (reverted due to issue with /bin/sh and `test` command)
-* Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
-* Moving our target to 2.5 and ALS to z13
 * Git performance analysis
+* Retro update of release notes: changelog & release notes #967
+* Moving our target to 2.5 and ALS to z13
+* Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
 
 # Feb 13, 2025
 * Retro update of release notes
