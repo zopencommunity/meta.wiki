@@ -24,6 +24,9 @@
 * Moving our target to 2.5 and ALS to z13 - target EOM March?
 * Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
 
+
+TODO: zopen_release_latest.json (maybe include both stable and dev in latest)
+
 # Feb 27, 2025
 * Big news!
   * Neovim is now functional!! `zopen install neovim`
