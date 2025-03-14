@@ -10,6 +10,9 @@
     * One approach - if a metadata.json does not exist, delete it
   * Deleting archived releases: e.g https://github.com/zopencommunity/pythonport
 * Updates
+  * Package manager updates
+  * Tooling updates:
+    * fzf, neovim
   * [Currency](https://zopen.community/#/updatestatus) updates
   * New page to track upstream status/patches:[upstream status](https://zopen.community/#/upstream)
 * University updates:
@@ -18,9 +21,7 @@
     * `zopen diagnostics` - PR created
   * RCVE / PES universities
     * Haritha to provide update
-* Git performance analysis
-* Retro update of release notes: changelog & release notes #967
-* Moving our target to 2.5 and ALS to z13
+* Moving our target to 2.5 and ALS to z13 - target EOM March?
 * Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
 
 # Feb 27, 2025
