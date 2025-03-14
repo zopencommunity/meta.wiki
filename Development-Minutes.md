@@ -3,7 +3,7 @@
 # March 14, 2025
 * Announcements
   * APAC Guild Meeting - https://github.com/orgs/zopencommunity/discussions/983
-  * Open Mainframe Project Annual Review Meeting held on March 13
+  * Open Mainframe Project Annual Review Meeting held on March 13 - https://github.com/openmainframeproject/tac/issues/625#issuecomment-2724727929
     * Asked how else they can help? (Mentorship, Machine resources, GPU resources)
 * Discussion items:
   * Pruning older releases
