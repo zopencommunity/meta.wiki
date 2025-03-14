@@ -1,4 +1,4 @@
-* **Project tracker:** https://github.com/orgs/zopencommunity/projects/5/views/1  
+Next topics: <add here>
 
 # March 14, 2025
 * Announcements
