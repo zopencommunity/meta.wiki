@@ -1,5 +1,28 @@
 * **Project tracker:** https://github.com/orgs/zopencommunity/projects/5/views/1  
 
+# March 14, 2025
+* Announcements
+  * APAC Guild Meeting - https://github.com/orgs/zopencommunity/discussions/983
+  * Open Mainframe Project Annual Review Meeting held on March 13
+    * Asked how else they can help? (Mentorship, Machine resources, GPU resources)
+* Discussion items:
+  * Pruning older releases
+    * One approach - if a metadata.json does not exist, delete it
+  * Deleting archived releases: e.g https://github.com/zopencommunity/pythonport
+* Updates
+  * [Currency](https://zopen.community/#/updatestatus) updates
+  * New page to track upstream status/patches:[upstream status](https://zopen.community/#/upstream)
+* University updates:
+  * RCOS:
+    * Redis - failing at link time
+    * `zopen diagnostics` - PR created
+  * RCVE / PES universities
+    * Haritha to provide update
+* Git performance analysis
+* Retro update of release notes: changelog & release notes #967
+* Moving our target to 2.5 and ALS to z13
+* Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
+
 # Feb 27, 2025
 * Big news!
   * Neovim is now functional!! `zopen install neovim`
