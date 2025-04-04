@@ -1,5 +1,31 @@
 Next topics: <add here>
 
+# April 4, 2025
+  * Pruning older releases
+    * Pruned pre-2023 releases: https://raw.githubusercontent.com/ZOSOpenTools/meta/main/docs/api/zopen_releases.json
+  * Deleted archived releases
+  * New json containing descriptions: https://raw.githubusercontent.com/ZOSOpenTools/meta/main/docs/api/zopen_releases_descriptions.json
+  * Updates to upstream status: https://zopen.community/#/upstreamstatus
+  * Mentorship program: https://mentorship.lfx.linuxfoundation.org/#my-account
+* Tool Updates
+  * stat (coreutils)
+    * Updated to include z/OS file attributes
+  * Tooling updates:
+    * Neovim updated to 0.11!
+    * Git updated to 2.49!
+  * [Currency](https://zopen.community/#/updatestatus) updates
+* University updates:
+  * RCOS:
+    * Redis - failing at link time
+    * `zopen diagnostics` - PR created
+  * RCVE / PES universities
+    * Haritha to provide update
+* Moving our target to 2.5 and ALS to z13 - target EOM April?
+* Documentation
+  * Updating contributors section
+* Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
+
+
 # March 14, 2025
 * Announcements
   * APAC Guild Meeting - https://github.com/orgs/zopencommunity/discussions/983
