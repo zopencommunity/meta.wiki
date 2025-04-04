@@ -22,10 +22,11 @@ Next topics: <add here>
     * Curl updated to 8.13
     * and more: https://zopen.community/#/newly_released
   * [Currency](https://zopen.community/#/updatestatus) updates
-* Upcoming
-  * coreutils (cp)
+* In progress
+  * coreutils (cp fix for untagged copies)
   * coreutils (ls -T and ls -E support)
-
+  * PostgreSQL
+  * ProcPS
 * University updates:
   * RCOS:
     * Redis - resolving link time issues
