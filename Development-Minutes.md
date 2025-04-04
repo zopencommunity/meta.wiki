@@ -1,25 +1,41 @@
 Next topics: <add here>
 
 # April 4, 2025
-  * Pruning older releases
+* General updates
+  * Pruning older releases (discussed last meeting)
     * Pruned pre-2023 releases: https://raw.githubusercontent.com/ZOSOpenTools/meta/main/docs/api/zopen_releases.json
-  * Deleted archived releases
+  * Archived repos now deleted (comp_*, javaport, pythonport)
   * New json containing descriptions: https://raw.githubusercontent.com/ZOSOpenTools/meta/main/docs/api/zopen_releases_descriptions.json
   * Updates to upstream status: https://zopen.community/#/upstreamstatus
+    * Bash, Libiconv, Ninja updated
   * Mentorship program: https://mentorship.lfx.linuxfoundation.org/#my-account
-* Tool Updates
+* Package Manager
+  * PR: https://github.com/zopencommunity/meta/pull/742
+  * Target for beta delivery? EOM April? 
+  * Documentation or blog for mirroring to nexus?
+* Tooling Updates
   * stat (coreutils)
     * Updated to include z/OS file attributes
   * Tooling updates:
-    * Neovim updated to 0.11!
-    * Git updated to 2.49!
+    * Neovim updated to 0.11
+    * Git updated to 2.49
+    * Curl updated to 8.13
+    * and more: https://zopen.community/#/newly_released
   * [Currency](https://zopen.community/#/updatestatus) updates
+* Upcoming
+  * coreutils (cp)
+  * coreutils (ls -T and ls -E support)
+
 * University updates:
   * RCOS:
-    * Redis - failing at link time
+    * Redis - resolving link time issues
     * `zopen diagnostics` - PR created
-  * RCVE / PES universities
-    * Haritha to provide update
+  * RCVE
+  * PES:
+    * AI Inferencing on z/OS – Porting the latest version of llamacpp to enable on-platform AI inferencing capabilities.
+    * Modern Packaging Support – Bringing RPM to z/OS to provide a battle-tested, flexible package management experience familiar to 
+    Linux/UNIX developers.
+   * AI-Native Storage – Investigating the porting of vector databases like Milvus to support AI workloads on z/OS.
 * Moving our target to 2.5 and ALS to z13 - target EOM April?
 * Documentation
   * Updating contributors section
