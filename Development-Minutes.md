@@ -29,6 +29,7 @@ Next topics: <add here>
   * PostgreSQL
   * GNU ed
   * net-tools
+  * LuaJIT
 * University updates:
   * RCOS:
     * Redis - successful build
@@ -46,6 +47,14 @@ Next topics: <add here>
 * Documentation
   * Updating contributors section
 * Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
+* TODO: tools that expect binary or ASCII should tag such files and ignore _ENCODE_FILE_NEW
+  * Consideration: $PROJECT_ENCODE_FILE_NEW - project specific environment variable?
+  * _ENCODE_FILE_NEW=IBM-1047 vim newfile
+  * alias evim="_ENCODE_FILE_NEW=IBM-1047 vim" - document it - TODO: write a page on how to deal with file tags (touch the file, chtag it, write to it)
+* Should _BPXK_AUTOCVT=ON consider other EBCDIC codepages - Erik to open an idea
+* PCCSID=1208 vs ASCII mode - to avoid conversion of UTF8-819 and vice versa. Issues when sending data to terminal
+* Are datasets encoded as IBM-037 as default?
+* Open an idea to get COBOL to respect file tags (ASCII source)
 
 # April 4, 2025
 * General updates
