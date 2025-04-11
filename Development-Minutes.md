@@ -1,5 +1,47 @@
 Next topics: <add here>
 
+# April 10, 2025
+* General updates
+  * Issues with zopen_releases.json cache - should now be resolved - hitting secondary rate limits https://raw.githubusercontent.com/ZOSOpenTools/meta/main/docs/api/zopen_releases.json
+  * Archived repos now deleted (comp_*, javaport, pythonport) - may cause issues when doing an zopen upgrade since they are no longer in the zopen_releases.json cache
+  * New json containing descriptions: https://raw.githubusercontent.com/ZOSOpenTools/meta/main/docs/api/zopen_releases_descriptions.json
+  * Updates to upstream status: https://zopen.community/#/upstreamstatus
+    * Bash, Libiconv, Ninja updated
+  * Mentorship program: https://mentorship.lfx.linuxfoundation.org/project/179eff76-1b03-4121-bf2d-edbc2f6bb6fc/mentees
+* Package Manager discussion recap
+  * PR: https://github.com/zopencommunity/meta/pull/742
+  * Target for beta delivery? EOM April? 
+  * Documentation or blog for mirroring to nexus?
+* Tooling Updates
+  * coreutils cat enhancements (-W and -B support)
+  * coreutils (cp fix for untagged copies)
+  * procps
+  * cpio: [cpio-2.15.20250409_114038.zos.pax.Z](https://github.com/zopencommunity/cpioport/releases/tag/STABLE_cpioport_3222) - (category: development)
+  * git-sizer: [git-sizer.20250409_154434.zos.pax.Z](https://github.com/zopencommunity/git-sizerport/releases/tag/DEV_git-sizerport_3224) - (category: utilities)
+  * lzip: [lzip-1.25.20250410_012242.zos.pax.Z](https://github.com/zopencommunity/lzipport/releases/tag/STABLE_lzipport_3227) - (category: compression)
+  * bc: [bc-1.08.1.20250410_005212.zos.pax.Z](https://github.com/zopencommunity/bcport/releases/tag/STABLE_bcport_3226) - (category: utilities)
+  * Redis
+  * [Currency](https://zopen.community/#/updatestatus) updates
+* In progress
+  * coreutils (ls -T and ls -E support)
+  * PostgreSQL
+  * GNU ed
+  * 
+* University updates:
+  * RCOS:
+    * Redis - resolving link time issues
+    * `zopen diagnostics` - PR created
+  * RCVE
+  * PES:
+    * AI Inferencing on z/OS – Porting the latest version of llamacpp to enable on-platform AI inferencing capabilities.
+    * Modern Packaging Support – Bringing RPM to z/OS to provide a battle-tested, flexible package management experience familiar to 
+    Linux/UNIX developers.
+   * AI-Native Storage – Investigating the porting of vector databases like Milvus to support AI workloads on z/OS.
+* Moving our target to 2.5 and ALS to z13 - target EOM April?
+* Documentation
+  * Updating contributors section
+* Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
+
 # April 4, 2025
 * General updates
   * Pruning older releases (discussed last meeting)
