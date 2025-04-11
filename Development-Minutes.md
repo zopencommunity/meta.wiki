@@ -6,6 +6,7 @@ Next topics: <add here>
     * Truncation on zopen_releases.json causing missing packages - should now be resolved - we were hitting secondary rate limits https://raw.githubusercontent.com/ZOSOpenTools/meta/main/docs/api/zopen_releases.json
     * Archived repos now deleted (comp_*, javaport, pythonport) - may cause issues when doing an zopen upgrade since they are no longer in the zopen_releases.json cache
     * New json containing descriptions: https://raw.githubusercontent.com/ZOSOpenTools/meta/main/docs/api/zopen_releases_descriptions.json
+    * zopen generate changes - adding a better README.md by default
   * Updates to upstream status: https://zopen.community/#/upstreamstatus
   * Mentorship program - projects now created: https://mentorship.lfx.linuxfoundation.org/project/179eff76-1b03-4121-bf2d-edbc2f6bb6fc/mentees
 * New Package Manager discussion - recap
