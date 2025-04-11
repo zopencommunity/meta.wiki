@@ -20,6 +20,7 @@ Next topics: <add here>
   * git-sizer: [git-sizer.20250409_154434.zos.pax.Z](https://github.com/zopencommunity/git-sizerport/releases/tag/DEV_git-sizerport_3224) - (category: utilities)
   * lzip: [lzip-1.25.20250410_012242.zos.pax.Z](https://github.com/zopencommunity/lzipport/releases/tag/STABLE_lzipport_3227) - (category: compression)
   * bc: [bc-1.08.1.20250410_005212.zos.pax.Z](https://github.com/zopencommunity/bcport/releases/tag/STABLE_bcport_3226) - (category: utilities)
+  * UUCP
   * Redis
   * [Currency](https://zopen.community/#/updatestatus) updates
 * In progress
