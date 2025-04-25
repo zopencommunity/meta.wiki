@@ -11,7 +11,9 @@ Next topics: <add here>
 * Discussion
   * Classiying beta package. We currently provide two streams, Dev and Stable, but they represent upstream status, not z/OS status.
   * We should provide a status field. ZOPEN_STATUS="beta", ZOPEN_STATUS="alpha", ZOPEN_STATUS="stable"
-* Moving our target to 2.5 and ALS to z13 - experiments underway
+* Performance / Feature considerations
+  * Faster allocators - https://github.com/zopencommunity/meta/issues/991
+  * Moving our target to 2.5 and ALS to z13 - experiments underway
 * New Package Manager discussion - recap
   * Details in https://github.com/zopencommunity/meta/pull/742
 * University updates:
