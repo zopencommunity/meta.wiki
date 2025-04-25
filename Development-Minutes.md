@@ -1,5 +1,43 @@
 Next topics: <add here>
 
+# April 25, 2025
+* General updates
+  * Q1 Digest recap - https://github.com/orgs/zopencommunity/discussions/1011
+  * Mentorship program - mentees have starting enrolling - https://mentorship.lfx.linuxfoundation.org/project/179eff76-1b03-4121-bf2d-edbc2f6bb6fc/mentees
+* Discussion
+  * Classiying beta package. We currently provide two streams, Dev and Stable, but they represent upstream status, not z/OS status.
+  * We should provide a status field. ZOPEN_STATUS="beta", ZOPEN_STATUS="alpha", ZOPEN_STATUS="stable"
+* Moving our target to 2.5 and ALS to z13 - experiments underway
+* 2025 OSS Tracker - https://github.com/zopencommunity/meta/issues/922
+* New Package Manager discussion - recap
+  * Details in https://github.com/zopencommunity/meta/pull/742
+* University updates:
+  * RCOS:
+    * Redis - successful build
+    * `zopen info` updates
+  * RCVE
+  * PES:
+    * AI Inferencing on z/OS – Porting the latest version of llamacpp to enable on-platform AI inferencing capabilities.
+    * Modern Packaging Support – Bringing RPM to z/OS to provide a battle-tested, flexible package management experience familiar to 
+    Linux/UNIX developers.
+   * AI-Native Storage – Investigating the porting of vector databases like Milvus to support AI workloads on z/OS.
+* Notable discussions:
+  * https://github.com/orgs/zopencommunity/discussions/1005
+  * https://github.com/orgs/zopencommunity/discussions/23
+
+* Documentation
+  * Updating contributors section
+* Document zopen's preference (?) for ccsid 819 when _BPKX_AUTOCVT=ON
+* TODO: tools that expect binary or ASCII should tag such files and ignore _ENCODE_FILE_NEW
+  * Consideration: $PROJECT_ENCODE_FILE_NEW - project specific environment variable?
+  * _ENCODE_FILE_NEW=IBM-1047 vim newfile
+  * alias evim="_ENCODE_FILE_NEW=IBM-1047 vim" - document it - TODO: write a page on how to deal with file tags (touch the file, chtag it, write to it)
+* Should _BPXK_AUTOCVT=ON consider other EBCDIC codepages - Erik to open an idea
+* PCCSID=1208 vs ASCII mode - to avoid conversion of UTF8-819 and vice versa. Issues when sending data to terminal
+* Are datasets encoded as IBM-037 as default?
+* Open an idea to get COBOL to respect file tags (ASCII source)
+
+
 # April 11, 2025
 * General updates
   * Package Manager 
