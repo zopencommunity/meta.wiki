@@ -4,11 +4,14 @@ Next topics: <add here>
 * General updates
   * Q1 Digest recap - https://github.com/orgs/zopencommunity/discussions/1011
   * Mentorship program - mentees have starting enrolling - https://mentorship.lfx.linuxfoundation.org/project/179eff76-1b03-4121-bf2d-edbc2f6bb6fc/mentees
+* 2025 OSS Tracker - https://github.com/zopencommunity/meta/issues/922
+* New Poll in the works: https://your.feedback.ibm.com/jfe/form/SV_d0Fkezuy2r001CK
+* Blogs
+  * https://dinoframe.io/tutorial/zopen-personal-filesystem - Thanks Lionel
 * Discussion
   * Classiying beta package. We currently provide two streams, Dev and Stable, but they represent upstream status, not z/OS status.
   * We should provide a status field. ZOPEN_STATUS="beta", ZOPEN_STATUS="alpha", ZOPEN_STATUS="stable"
 * Moving our target to 2.5 and ALS to z13 - experiments underway
-* 2025 OSS Tracker - https://github.com/zopencommunity/meta/issues/922
 * New Package Manager discussion - recap
   * Details in https://github.com/zopencommunity/meta/pull/742
 * University updates:
