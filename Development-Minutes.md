@@ -1,4 +1,4 @@
-Next topics: <add here>
+Next topics: rpm
 
 # April 25, 2025
 * General updates
@@ -11,6 +11,7 @@ Next topics: <add here>
 * Discussion
   * Classiying beta package. We currently provide two streams, Dev and Stable, but they represent upstream status, not z/OS status.
   * We should provide a status field. ZOPEN_STATUS="beta", ZOPEN_STATUS="alpha", ZOPEN_STATUS="stable"
+  * Or do we use test status as the indicator
 * Performance / Feature considerations
   * Faster allocators - https://github.com/zopencommunity/meta/issues/991
   * Moving our target to 2.5 and ALS to z13 - experiments underway
