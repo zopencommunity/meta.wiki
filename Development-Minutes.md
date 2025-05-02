@@ -1,4 +1,5 @@
-Next topics: rpm
+Next topics:
+* How do we make contributing easier? Videos
 
 # April 25, 2025
 * General updates
