@@ -1,6 +1,9 @@
 Next topics:
 * How do we make contributing easier? Videos
 
+
+* https://github.com/zopencommunity/meta/issues/511
+
 # April 25, 2025
 * General updates
   * Q1 Digest recap - https://github.com/orgs/zopencommunity/discussions/1011
