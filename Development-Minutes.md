@@ -2,17 +2,46 @@
 
 * 2025 Tools Poll
   * Results here: https://github.com/orgs/zopencommunity/discussions/1019
+  * DevOps & Automation!
   * Coreutils, Ansible, and Jenkins in the top 3
   * Next steps: Revisit priority list here: https://github.com/zopencommunity/meta/issues/922
-* OMP Mentorship
 * How do we encourage more contributions?
   * What we've done in the past:
     * Guild Meetings, conferences, University programs
   * Ideas to entice more contributions:
-    * Promoting z/OS access
-    * Reduce learning curve - Video demos of contribution process
-    * Bounty program?
     * Badges - OMP can provide badges
+    * Promoting z/OS access
+    * Reduce learning curve
+      * Video demos of contribution process
+    * Bounty program?
+* RVCE university completed stage 1 of AI Assisted Porting!
+  * https://github.com/zopencommunity/datasetautomation
+  * https://github.com/zopencommunity/autoporting
+* PES University - starting June 1 - July 31
+  * AI Inferencing on z/OS – Porting the latest version of llamacpp to enable on-platform AI inferencing capabilities.
+  * Modern Packaging Support – Bringing RPM to z/OS to provide a battle-tested, flexible package management experience familiar to Linux/UNIX developers.
+  * z/OS Native Storage – Exploring the porting of NoSQL databases, or potentially continuing AI-assisted porting initiative, subject to availability of GPU.
+* OMP Mentorship - Starting in June - https://mentorship.lfx.linuxfoundation.org/project/179eff76-1b03-4121-bf2d-edbc2f6bb6fc/mentees
+  * LuaJIT
+  * DNF5 and/or AI Assisted Porting
+* New Tools
+  * Gradle 
+  * glow - TUI markdown viewer
+  * scc - code counter
+  * apr - apache portable runtime
+  * util-linux - added more, hexdump, etc...
+* In Progress tools
+  * chezmoi - Sabitha
+  * gflags - Sabitha
+  * libarchive - Rahul (new contributor)
+  * postgresql - Sravani and Vikas (new contributors)
+  * memory management library - mimalloc, jemalloc, tcmalloc (bazel dependency) - Sachin 
+* Targeting V2R5 - starting with core tools:
+  * git, curl - sabiths
+  * perl, vim & bash Igor
+  * gpg , all its libs Haritha
+  * Less, Ncurses, Which, jq, GNU Make - sachin
+
 
 * Eliminate project specific environment variables (.appenv file generation for projects) - https://github.com/zopencommunity/meta/issues/511
 
