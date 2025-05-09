@@ -1,8 +1,20 @@
-Next topics:
-* How do we make contributing easier? Videos
+# May 9, 2025
 
+* 2025 Tools Poll
+  * Results here: https://github.com/orgs/zopencommunity/discussions/1019
+  * Coreutils, Ansible, and Jenkins in the top 3
+  * Next steps: Revisit priority list here: https://github.com/zopencommunity/meta/issues/922
+* OMP Mentorship
+* How do we encourage more contributions?
+  * What we've done in the past:
+    * Guild Meetings, conferences, University programs
+  * Ideas to entice more contributions:
+    * Promoting z/OS access
+    * Reduce learning curve - Video demos of contribution process
+    * Bounty program?
+    * Badges - OMP can provide badges
 
-* https://github.com/zopencommunity/meta/issues/511
+* Eliminate project specific environment variables (.appenv file generation for projects) - https://github.com/zopencommunity/meta/issues/511
 
 # April 25, 2025
 * General updates
