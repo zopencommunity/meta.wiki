@@ -1,5 +1,6 @@
 # May 9, 2025
 
+* TSC Scheduling discussion
 * 2025 Tools Poll
   * Results here: https://github.com/orgs/zopencommunity/discussions/1019
   * DevOps & Automation!
