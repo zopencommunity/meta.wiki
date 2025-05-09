@@ -1,10 +1,14 @@
 # May 9, 2025
 
 * TSC Scheduling discussion
+  * Monday: Gary, russell, Igor - check with Mike
+  * Tuesday: russell
+  * Wednesday: russell, Igor
 * 2025 Tools Poll
   * Results here: https://github.com/orgs/zopencommunity/discussions/1019
   * DevOps & Automation!
   * Coreutils, Ansible, and Jenkins in the top 3
+  * Jenkins - porting Jenkins worker node 
   * Next steps: Revisit priority list here: https://github.com/zopencommunity/meta/issues/922
 * How do we encourage more contributions?
   * What we've done in the past:
@@ -42,9 +46,8 @@
   * perl, vim & bash Igor
   * gpg , all its libs Haritha
   * Less, Ncurses, Which, jq, GNU Make - sachin
-
-
 * Eliminate project specific environment variables (.appenv file generation for projects) - https://github.com/zopencommunity/meta/issues/511
+* zoslib - consider taking action when am (ambiguous) var is set to 1 
 
 # April 25, 2025
 * General updates
