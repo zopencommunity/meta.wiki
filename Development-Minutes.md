@@ -1,6 +1,7 @@
 # May 25, 2025
 
 * TSC Meetings rescheduled to Mondays - thank you
+* Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
 
 Major updates
 * Core tools (vim, bash, curl, git, and others) upgrade to target 2.5 as min OS and z13 as min arch
