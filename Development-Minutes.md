@@ -38,6 +38,7 @@ Major updates
   * postgresql - Sravani and Vikas (new contributors)
   * memory management library - mimalloc, jemalloc, tcmalloc (bazel dependency) - Sachin 
   * bazel - build system for tcmalloc and mongodb
+  * ccache
 * Eliminate project specific environment variables (.appenv file generation for projects) - https://github.com/zopencommunity/meta/issues/511
 * zoslib - consider taking action when am (ambiguous) var is set to 1 
 
