@@ -6,9 +6,11 @@
 Major updates
 * Core tools (vim, bash, curl, git, and others) upgrade to target 2.5 as min OS and z13 as min arch
   * Upgrade to 2.5 across **all** zopen community tools will occur this week
-  * Consider adding a check in zopen list or zopen install 
+  * Consider adding a check in zopen list or zopen install
 * Automatic merging of Bump PRs
+  * TODO: Consider which tools are critical (do we consider install or OEF integration)
 * zopen-build updated to automatically rename conflicting tools in /bin by prefixing GNU-licensed tools with g and others with zot.
+  * TODO: Check for mirrors in url - make sure gnu tools have gnu in the mirror as well
 * 2025 Tools Poll
   * Final Results are here: https://github.com/orgs/zopencommunity/discussions/1019
   * Next steps: Revisit priority list here: https://github.com/zopencommunity/meta/issues/922
