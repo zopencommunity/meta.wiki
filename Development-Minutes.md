@@ -1,3 +1,45 @@
+# May 25, 2025
+
+* TSC Meetings rescheduled to Mondays - thank you
+
+Major updates
+* Core tools (vim, bash, curl, git, and others) upgrade to target 2.5 as min OS and z13 as min arch
+  * Upgrade to 2.5 across **all** zopen community tools will occur this week
+* 2025 Tools Poll
+  * Final Results are here: https://github.com/orgs/zopencommunity/discussions/1019
+  * Next steps: Revisit priority list here: https://github.com/zopencommunity/meta/issues/922
+* How do we encourage more contributions?
+  * What we've done in the past:
+    * Guild Meetings, conferences, University programs
+    * Potential Upcoming Conferences: OMP Community Day in TechXChange, GSE UK?
+  * Ideas to entice more contributions:
+    * Badges - OMP can provide badges - work with Tom Slando to create a formal badge program for contributors
+    * Promoting z/OS access - should we advertise it?
+    * Reduce learning curve
+      * Video demos of contribution process - added to https://zopen.community/#/Guides/Porting
+    * Bounty program?
+* University programs underway
+* PES University - starting June 1 - July 31
+  * AI Inferencing on z/OS – Porting the latest version of llamacpp to enable on-platform AI inferencing capabilities.
+  * Modern Packaging Support – Bringing RPM to z/OS to provide a battle-tested, flexible package management experience familiar to Linux/UNIX developers.
+  * z/OS Native Storage – Exploring the porting of NoSQL databases, or potentially continuing AI-assisted porting initiative, subject to availability of GPU.
+* Georgia Tech - 5 students enrolled
+  * https://github.com/orgs/zopencommunity/projects/9/views/1?system_template=team_planning&pane=issue&itemId=111580236
+* OMP Mentorship - Starting in June - https://mentorship.lfx.linuxfoundation.org/project/179eff76-1b03-4121-bf2d-edbc2f6bb6fc/mentees
+  * LuaJIT
+* Ported OSS
+  * libarchive - Rahul (new contributor)
+  * fish
+* In Progress tools
+  * chezmoi - Sabitha
+  * gflags - Sabitha
+  * postgresql - Sravani and Vikas (new contributors)
+  * memory management library - mimalloc, jemalloc, tcmalloc (bazel dependency) - Sachin 
+  * bazel - build system for tcmalloc and mongodb
+* Eliminate project specific environment variables (.appenv file generation for projects) - https://github.com/zopencommunity/meta/issues/511
+* zoslib - consider taking action when am (ambiguous) var is set to 1 
+
+
 # May 9, 2025
 
 * TSC Scheduling discussion
