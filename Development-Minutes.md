@@ -1,3 +1,40 @@
+# June 9, 2025
+
+* Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
+
+Major updates
+* Tool updates:
+  * Curl
+    * **SFTP Support**: Transfer files with SFTP using `libssh2`.
+    ```bash
+    curl -k sftp://127.0.0.1 --user "itodoro:password"
+    ```
+    * **Public Suffix List**: Improved cookie and domain validation using `libpsl`.
+    * **File Tagging**: The `_ENCODE_FILE_NEW` tag is now honored to set the correct encoding on new files created with `-o`. _ENCODE_FILE_NEW=BINARY curl -O [https://example.com/file.tar.gz](https://example.com/file.tar.gz)
+  * ccache – Compiler cache to speed up rebuilds (Bash - 3mins vs 17 seconds for a clean build)
+  * file – Utility to determine file types
+* In Progress
+  * Jenkins, Hazelcast, PostgreSQL, APR
+* 2025 Tools Poll results - what is in progress?
+  * https://github.com/zopencommunity/meta/issues/922
+* University Stude
+* How do we encourage more contributions?
+  * What we've done in the past:
+    * Guild Meetings, conferences, University programs
+    * Potential Upcoming Conferences: OMP Community Day in TechXChange, GSE UK?
+  * Ideas to entice more contributions:
+    * Badges - OMP can provide badges - work with Tom Slando to create a formal badge program for contributors
+    * Promoting z/OS access - should we advertise it?
+    * Reduce learning curve
+      * Video demos of contribution process - added to https://zopen.community/#/Guides/Porting
+    * Bounty program?
+
+* Ported OSS
+  * libarchive - Rahul (new contributor)
+  * fish
+* Eliminate project specific environment variables (.appenv file generation for projects) - https://github.com/zopencommunity/meta/issues/511
+* zoslib - consider taking action when am (ambiguous) var is set to 1 
+
 # May 25, 2025
 
 * TSC Meetings rescheduled to Mondays - thank you
