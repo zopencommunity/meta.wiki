@@ -3,6 +3,12 @@
 * Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
 
 Major updates
+* Improved Package manager next steps - https://github.com/zopencommunity/meta/pull/742
+  * Create a new dev meta package with the new zopen package manager
+    - https://github.com/zopencommunity/metaport/blob/main/buildenv - our current package is already DEV? We will need to switch it
+  * Test it internally - Add tests
+  * Update docs
+  * Blog about it (mirroring) to raise awareness
 * Tool updates:
   * Curl
     * **SFTP Support**: Transfer files with SFTP using `libssh2`.
@@ -14,20 +20,20 @@ Major updates
   * ccache – Compiler cache to speed up rebuilds (Bash - 3mins vs 17 seconds for a clean build)
   * file – Utility to determine file types
 * In Progress
-  * Jenkins, Hazelcast, PostgreSQL, APR
+  * Jenkins, Hazelcast, PostgreSQL, APR, and more!
 * 2025 Tools Poll results - what is in progress?
   * https://github.com/zopencommunity/meta/issues/922
-* University Stude
 * How do we encourage more contributions?
   * What we've done in the past:
     * Guild Meetings, conferences, University programs
     * Potential Upcoming Conferences: OMP Community Day in TechXChange, GSE UK?
   * Ideas to entice more contributions:
     * Badges - OMP can provide badges - work with Tom Slando to create a formal badge program for contributors
-    * Promoting z/OS access - should we advertise it?
-    * Reduce learning curve
+    * Promoting z/OS access - should we advertise it? (5 more instances now available)
+    * Reduce onboarding efforts:
       * Video demos of contribution process - added to https://zopen.community/#/Guides/Porting
     * Bounty program?
+
 
 * Ported OSS
   * libarchive - Rahul (new contributor)
