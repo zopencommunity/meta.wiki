@@ -16,11 +16,20 @@ Major updates
     curl -k sftp://127.0.0.1 --user "itodoro:password"
     ```
     * **Public Suffix List**: Improved cookie and domain validation using `libpsl`.
-    * **File Tagging**: The `_ENCODE_FILE_NEW` tag is now honored to set the correct encoding on new files created with `-o`. _ENCODE_FILE_NEW=BINARY curl -O [https://example.com/file.tar.gz](https://example.com/file.tar.gz)
+    * **File Tagging**: The `_ENCODE_FILE_NEW` tag is now honored to set the correct encoding on new files created with `-o`. `_ENCODE_FILE_NEW=BINARY curl -O https://example.com/file.tar.gz`
   * ccache – Compiler cache to speed up rebuilds (Bash - 3mins vs 17 seconds for a clean build)
   * file – Utility to determine file types
+* Build Automation discussion - How can we improve zopen-build framework further?
+  * Compare our zopen-build model to brew
+    * Add install verification tests to our buildenv - https://github.com/Homebrew/homebrew-core/blob/0f4c8ff5b11da2f57cad456b775e5edc60688784/Formula/c/ccache.rb#L93
+    * Add runtime library dependencies - https://github.com/Homebrew/homebrew-core/blob/0f4c8ff5b11da2f57cad456b775e5edc60688784/Formula/c/ccache.rb#L27-L31
+  * Improve build turnaround times
+    * Use ccache (3mins vs 17s for a bash clean build)
 * In Progress
   * Jenkins, Hazelcast, PostgreSQL, APR, and more!
+* University Programs
+  * GT - 4 students working on: Coreutils (improving quality), GNU inetutils, OpenVPN (and dependency ASIO), and Ansible
+  * PES - 12 students working on Redis, LLamaCPP, and RPM
 * 2025 Tools Poll results - what is in progress?
   * https://github.com/zopencommunity/meta/issues/922
 * How do we encourage more contributions?
@@ -33,13 +42,7 @@ Major updates
     * Reduce onboarding efforts:
       * Video demos of contribution process - added to https://zopen.community/#/Guides/Porting
     * Bounty program?
-
-
-* Ported OSS
-  * libarchive - Rahul (new contributor)
-  * fish
 * Eliminate project specific environment variables (.appenv file generation for projects) - https://github.com/zopencommunity/meta/issues/511
-* zoslib - consider taking action when am (ambiguous) var is set to 1 
 
 # May 25, 2025
 
