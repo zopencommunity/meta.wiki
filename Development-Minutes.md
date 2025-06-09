@@ -2,7 +2,6 @@
 
 * Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
 
-Major updates
 * Improved Package manager next steps - https://github.com/zopencommunity/meta/pull/742
   * Create a new dev meta package with the new zopen package manager
     - https://github.com/zopencommunity/metaport/blob/main/buildenv - our current package is already DEV? We will need to switch it
