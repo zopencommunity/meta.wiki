@@ -1,3 +1,48 @@
+# June 23, 2025
+
+* Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
+
+* Improved Package manager next steps - https://github.com/zopencommunity/meta/pull/742
+  * Create a new dev meta package with the new zopen package manager
+    - https://github.com/zopencommunity/metaport/blob/main/buildenv - DONE - thanks Russell!
+  * Test it internally - Add tests
+  * Update docs
+  * Blog about it (mirroring) to raise awareness
+* **Tool updates:**
+  * Community updates
+    * Jenkins (ported)
+    * Hazelcast (in progress)
+    * PostgreSQL (in progress - build completed)
+    * APR (in progress - build completed)
+  * **PES University**
+    * Redis - 
+    * LLamacpp
+    * RPM
+  * **Georgia Tech University Updates**
+    * Coreutils - large # of failures due to differences in strerror (EDC* error prefix and '.') - overriding strerror for "linux compat mode"
+   * GNU inetutils - https://www.gnu.org/software/inetutils/ - working towards a build, no blockers at the moment
+   * OpenVPN
+     * Has a few dependencies (e.g ASIO) - ASIO ported - Asio is a cross-platform C++ library for network and low-level I/O programming that provides developers with a consistent asynchronous model using a modern C++ approach.
+* Build Automation discussion - How can we improve zopen-build framework further?
+  * Improve build turnaround times
+    * Use ccache (3mins vs 17s for a bash clean build)
+
+
+* 2025 Tools Poll results - what is in progress?
+  * https://github.com/zopencommunity/meta/issues/922
+* How do we encourage more contributions?
+  * What we've done in the past:
+    * Guild Meetings, conferences, University programs
+    * Potential Upcoming Conferences: OMP Community Day in TechXChange, GSE UK?
+  * Ideas to entice more contributions:
+    * Badges - OMP can provide badges - work with Tom Slando to create a formal badge program for contributors
+    * Promoting z/OS access - should we advertise it? (5 more instances now available)
+    * Reduce onboarding efforts:
+      * Video demos of contribution process - added to https://zopen.community/#/Guides/Porting
+    * Bounty program?
+* Eliminate project specific environment variables (.appenv file generation for projects) - https://github.com/zopencommunity/meta/issues/511
+
+
 # June 9, 2025
 
 * Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
