@@ -5,6 +5,11 @@
 * Improved Package manager next steps - https://github.com/zopencommunity/meta/pull/742
   * Create a new dev meta package with the new zopen package manager
     - https://github.com/zopencommunity/metaport/blob/main/buildenv - DONE - thanks Russell!
+  * TODO: Should meta update automatically after an install? Potentially base it on date of current version of meta
+  * TODO: zopen install --all should support an exclude-list
+  * TODO: Test zopen install --all and check if there are any collisions between /bin/ and zopen/usr/local/[s]bin
+  * TODO: Check if zopen-config adds sbin - potentially add an option to toggle 
+  * TODO: consider extending prefix logic for collisions to consider.
   * Test it internally - Add tests
   * Update docs
   * Blog about it (mirroring) to raise awareness
