@@ -14,6 +14,12 @@
    * https://github.com/zopencommunity/meta/issues/1064
   * TODO: Check if zopen-config adds sbin - potentially add an option to toggle 
     * https://github.com/zopencommunity/meta/issues/1065
+  * TODO: Mention that we are aiming to replace STABLE with this version by a set date (September?)
+  * TODO: Add a runtime dependency to meta for popular tools. 
+  * TODO: When an install fails - describe how to go back to an earlier version
+  * TODO: Important messages like warnings/failures should be emitted at the end
+  * TODO: quiet mode in zopen install
+  * TODO: describe the future plan (summary) for the zopen package manager
   * Test it internally - Add tests
   * Update docs
   * Blog about it (mirroring) to raise awareness
