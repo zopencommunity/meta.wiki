@@ -17,27 +17,28 @@
   * Test it internally - Add tests
   * Update docs
   * Blog about it (mirroring) to raise awareness
-* **Zopen Community Updates:**
-  * Ccache integration into zopen build
-  * Badge Programs - https://zopen.community/#/Badges
+* **Other Zopen Community Updates:**
+  * Ccache integration into zopen build - https://github.com/zopencommunity/meta/pull/1061
+  * Badge Programs - working with OMP to develop a badge program (WIP: https://zopen.community/#/Badges)
 * **Tool updates:**
   * Community updates
-    * Jenkins (ported)
+    * Jenkins (ported and now available - zopen install jenkins)
     * Hazelcast (in progress)
     * PostgreSQL (in progress - build completed)
     * APR (in progress - build completed)
+    * bazel (in progress)
   * **PES University**
-    * Redis - 
-    * LLamacpp
-    * RPM
+    * Redis - Resolved issues, enabling test cases and developing demos
+    * LLamacpp - Updated to the latest version, enabling SIMD and exploring MASS and OpenBlas integration
+    * RPM - WIP
   * **Georgia Tech University Updates**
+    * GRPC - Successfully ported - enabling examples
+    * Ansible - successfully ran a playbook locally on z/OS
     * Coreutils - large # of failures due to differences in strerror (EDC* error prefix and '.') - overriding strerror for "linux compat mode"
-   * GNU inetutils - https://www.gnu.org/software/inetutils/ - working towards a build, no blockers at the moment
-   * OpenVPN
-     * Has a few dependencies (e.g ASIO) - ASIO ported - Asio is a cross-platform C++ library for network and low-level I/O programming that provides developers with a consistent asynchronous model using a modern C++ approach.
-* Build Automation discussion - How can we improve zopen-build framework further?
-  * Improve build turnaround times
-    * Use ccache (3mins vs 17s for a bash clean build)
+    * GNU inetutils - https://www.gnu.org/software/inetutils/ - working towards a build, no blockers at the moment
+    * OpenVPN
+      * Has a few dependencies (e.g ASIO) - ASIO ported - Asio is a cross-platform C++ library for network and low-level I/O programming that provides developers with a consistent asynchronous model using a modern C++ approach.
+
 
 # June 23, 2025
 
