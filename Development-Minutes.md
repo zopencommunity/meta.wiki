@@ -1,3 +1,40 @@
+# July 7, 2025
+
+* Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
+
+* Improved Package manager next steps - https://github.com/zopencommunity/meta/pull/742
+  * Create a new dev meta package with the new zopen package manager
+    - https://github.com/zopencommunity/metaport/blob/main/buildenv - DONE - thanks Russell!
+  * TODO: Should meta update automatically after an install? Potentially base it on date of current version of meta
+  * TODO: zopen install --all should support an exclude-list
+  * TODO: Test zopen install --all and check if there are any collisions between /bin/ and zopen/usr/local/[s]bin
+  * TODO: Check if zopen-config adds sbin - potentially add an option to toggle 
+  * TODO: consider extending prefix logic for collisions to consider.
+  * Test it internally - Add tests
+  * Update docs
+  * Blog about it (mirroring) to raise awareness
+* **Zopen Community Updates:**
+  * Ccache integration into zopen build
+  * Badge Programs - https://zopen.community/#/Badges
+* **Tool updates:**
+  * Community updates
+    * Jenkins (ported)
+    * Hazelcast (in progress)
+    * PostgreSQL (in progress - build completed)
+    * APR (in progress - build completed)
+  * **PES University**
+    * Redis - 
+    * LLamacpp
+    * RPM
+  * **Georgia Tech University Updates**
+    * Coreutils - large # of failures due to differences in strerror (EDC* error prefix and '.') - overriding strerror for "linux compat mode"
+   * GNU inetutils - https://www.gnu.org/software/inetutils/ - working towards a build, no blockers at the moment
+   * OpenVPN
+     * Has a few dependencies (e.g ASIO) - ASIO ported - Asio is a cross-platform C++ library for network and low-level I/O programming that provides developers with a consistent asynchronous model using a modern C++ approach.
+* Build Automation discussion - How can we improve zopen-build framework further?
+  * Improve build turnaround times
+    * Use ccache (3mins vs 17s for a bash clean build)
+
 # June 23, 2025
 
 * Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
