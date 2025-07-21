@@ -31,15 +31,16 @@
     * PostgreSQL (in progress - build completed)
     * APR (in progress - build completed)
     * bazel (in progress)
-    * mkcert (in progresS)
+    * mkcert (in progress)
   * **PES University**
     * Redis - 3 example demos created, test case quality increased
     * LLamacpp - Updated to the latest version, enabling SIMD and exploring MASS and OpenBlas integration
     * RPM - Build successful, resolving runtime issues
   * **Georgia Tech University Updates**
     * GRPC - Successfully ported, example working
+    * Debugger (lldb/strace/homegrown) - Aryan is experimenting
     * Ansible - Successfully ran a playbook locally on z/OS
-    * Coreutils - Success rate now at 92%
+    * Coreutils - Success rate now at 92%!
     * GNU inetutils - https://www.gnu.org/software/inetutils/ - working towards a build, no blockers at the moment
     * OpenVPN
       * Has a few dependencies (e.g ASIO) - ASIO ported - Asio is a cross-platform C++ library for network and low-level I/O programming that provides developers with a consistent asynchronous model using a modern C++ approach.
