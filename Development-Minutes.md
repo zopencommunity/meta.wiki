@@ -2,6 +2,9 @@
 
 * Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
 
+* Enabling code-assist in the zopen community:
+  * Options: https://github.com/marketplace/gemini-code-assist, code-rabbit
+  * e.g https://github.com/IgorTodorovskiIBM/asmdio/pull/1
 * Improved Package manager next steps - https://github.com/zopencommunity/meta/pull/742
   * New packages now have meta as a runtime dependency - automatically triggering updates to meta
   * TODO: zopen install --all should support an exclude-list
@@ -10,6 +13,9 @@
   * Test it internally - Add tests
   * Update docs
   * Blog about it (mirroring) to raise awareness
+* Internationalization Support with Gettext
+  * todo
+* Discussion on rpm and dnf5 next steps
 * **Other Zopen Community Updates:**
   * Badge Programs - working with OMP to develop a badge program (WIP: https://zopen.community/#/Badges)
   * Awaiting badge logos from OMP
