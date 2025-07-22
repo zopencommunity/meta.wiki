@@ -2,6 +2,9 @@
 
 * Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
 
+* Enabling code-assist in the zopen community:
+  * Options: https://github.com/marketplace/gemini-code-assist, code-rabbit
+  * e.g https://github.com/IgorTodorovskiIBM/asmdio/pull/1
 * Improved Package manager next steps - https://github.com/zopencommunity/meta/pull/742
   * New packages now have meta as a runtime dependency - automatically triggering updates to meta
   * TODO: zopen install --all should support an exclude-list
@@ -10,37 +13,28 @@
   * Test it internally - Add tests
   * Update docs
   * Blog about it (mirroring) to raise awareness
-* Porting DNF5 to z/OS (a Linux-compat Package Manager)
-  * rpm - https://github.com/zopencommunity/rpmport
-    * Build is now successful! PES Team is resolving functional issues
-  * dnf5 - depends on libsolv - Sachin will work on this in parallel
-  * createrepo_c - depends on glib 2.0 - Igor 
-  * subscription-manager (optional) - TBD
-* Enabling code-assist in the zopen community:
-  * Options: https://github.com/marketplace/gemini-code-assist, code-rabbit
-  * e.g https://github.com/IgorTodorovskiIBM/asmdio/pull/1
 * Internationalization Support with Gettext
-  * Enabling multi-langauge support in all of our tools
-  * e.g. (LANG=fr_FR.UTF-8 git --help)
+  * todo
+* Discussion on rpm and dnf5 next steps
 * **Other Zopen Community Updates:**
   * Badge Programs - working with OMP to develop a badge program (WIP: https://zopen.community/#/Badges)
   * Awaiting badge logos from OMP
 * **Tool updates:**
   * In progress/Completed
     * Hazelcast (in progress)
-    * PostgreSQL (in progress - build completed)
-    * APR (in progress - build completed)
-    * bazel (in progress)
-    * mkcert (in progress)
+    * PostgreSQL (in progress - build completed) - Volunteers (init.db issue)
+    * APR (in progress - build completed, PR in progress) - Haritrha
+    * bazel (in progress) - Haritha
+    * mkcert (in progress) - Igor
+    * ruby (in progress) - Haritha
   * **PES University**
     * Redis - 3 example demos created, test case quality increased
     * LLamacpp - Updated to the latest version, enabling SIMD and exploring MASS and OpenBlas integration
     * RPM - Build successful, resolving runtime issues
   * **Georgia Tech University Updates**
     * GRPC - Successfully ported, example working
-    * Debugger (lldb/strace/homegrown) - Aryan is experimenting
     * Ansible - Successfully ran a playbook locally on z/OS
-    * Coreutils - Success rate now at 92%!
+    * Coreutils - Success rate now at 92%
     * GNU inetutils - https://www.gnu.org/software/inetutils/ - working towards a build, no blockers at the moment
     * OpenVPN
       * Has a few dependencies (e.g ASIO) - ASIO ported - Asio is a cross-platform C++ library for network and low-level I/O programming that provides developers with a consistent asynchronous model using a modern C++ approach.
