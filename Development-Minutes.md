@@ -1,3 +1,7 @@
+# Topics for next session
+* IBM Z day? any interest
+* Monthly Digest
+
 # July 21, 2025
 
 * Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
