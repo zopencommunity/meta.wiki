@@ -1,6 +1,4 @@
-# Topics for next session
-* IBM Z day? any interest
-* Monthly Digest
+
 
 # August 8, 2025
 
@@ -12,6 +10,9 @@
   * Anything that we may have missed? This will be provided to OMP next week
 
 ## Discussion
+
+* Upcoming Guild Meetings
+  * What topics would you be interested in? 
 * Improved Package manager next steps - https://github.com/zopencommunity/meta/pull/742
   * New packages now have meta as a runtime dependency - automatically triggering updates to meta
   * TODO: zopen install --all should support an exclude-list
