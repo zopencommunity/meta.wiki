@@ -15,6 +15,7 @@
 
 * Upcoming Guild Meetings
   * What topics would you be interested in? 
+    * Demos from university projects (MCP, local inferencing), Redis demo
 * IBM Z Day (virtual session) - any non-IBMers interested in a collab session?
 * Improved Package manager next steps - https://github.com/zopencommunity/meta/pull/742
   * New packages now have meta as a runtime dependency - automatically triggering updates to meta
