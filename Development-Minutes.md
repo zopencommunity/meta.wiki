@@ -2,6 +2,38 @@
 * IBM Z day? any interest
 * Monthly Digest
 
+# August 8, 2025
+
+## Updates
+* Badge nominations are now live: https://zopen.community/#/Badges
+  * OMP will issue a blog next week and spread the word via LinkedIn
+  * We can begin the review process in the next TSC call
+* Quarterly digest - https://github.com/orgs/zopencommunity/discussions/1088
+  * Anything that we may have missed? This will be provided to OMP next week
+
+## Discussion
+* Improved Package manager next steps - https://github.com/zopencommunity/meta/pull/742
+  * New packages now have meta as a runtime dependency - automatically triggering updates to meta
+  * TODO: zopen install --all should support an exclude-list
+    * https://github.com/zopencommunity/meta/issues/1063
+  * TODO: describe the future plan (summary) for the zopen package manager
+  * Test it internally - Add tests
+  * Update docs
+  * Blog about it (mirroring) to raise awareness
+* Enabling code-assist in the zopen community and Github Marketplace Apps
+  * https://github.com/marketplace?type=apps
+  * Options: https://github.com/marketplace/gemini-code-assist, code-rabbit
+  * e.g https://github.com/IgorTodorovskiIBM/asmdio/pull/1
+* Discussion on rpm and dnf5 next steps
+* In progress
+  * PostgreSQL (in progress - build completed)
+  * APR (in progress - build completed, PR in progress)
+  * bazel (in progress) - Haritha
+  * ruby (in progress) - Haritha
+  * glib - Sachin
+  * createrepo_c
+  * catimg - display images on the terminal
+
 # July 21, 2025
 
 * Project view: https://github.com/orgs/zopencommunity/projects/5/views/1
