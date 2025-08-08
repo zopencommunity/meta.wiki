@@ -9,6 +9,7 @@
 * Quarterly digest - https://github.com/orgs/zopencommunity/discussions/1088
   * Anything that we may have missed? This will be provided to OMP next week
 * Meta PRs: https://github.com/zopencommunity/meta/pulls
+* zopen community will be getting a dedicated space in OMP's youtube channel
 
 ## Discussion
 
