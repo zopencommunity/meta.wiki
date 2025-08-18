@@ -1,4 +1,9 @@
-
+# August 18, 2025
+* Review of Badge nominations: https://zopen.community/#/Badges
+* Meta PRs: https://github.com/zopencommunity/meta/pulls
+* zopen community will be getting a dedicated space in OMP's youtube channel
+* https://github.com/marketplace/gemini-code-assist
+* Billing: https://github.com/enterprises/open-mainframe-project/billing/usage?period=3&group=2&customer=13937592&query=product:actions
 
 # August 8, 2025
 
