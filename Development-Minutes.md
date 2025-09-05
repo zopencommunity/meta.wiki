@@ -1,3 +1,6 @@
+### Meeting minutes are now available at https://github.com/zopencommunity/technical-steering-committee/tree/main/meetings
+
+
 # August 18, 2025
 * Should we introduce a TSC repo? 
   * Maintain TSC-specific content like meeting minute backups, spreadsheets, etc.
